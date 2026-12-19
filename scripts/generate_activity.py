@@ -124,15 +124,15 @@ def generate_svg(calendar: Mapping[str, object], last_updated: str) -> str:
     width = max(960, left + len(weeks) * step_x + 18)
 
     lines = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 255" role="img"',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 233" role="img"',
         '     aria-labelledby="title desc">',
         '  <title id="title">GitHub contribution calendar</title>',
-        f'  <desc id="desc">{total} contributions from {html.escape(start_date.isoformat())} to {html.escape(end_date.isoformat())}. Automatically updated daily.</desc>',
-        '  <rect width="100%" height="255" fill="#0c1019" rx="12"/>',
+        f'  <desc id="desc">{total} contributions from {html.escape(start_date.isoformat())} to {html.escape(end_date.isoformat())}. Updated from GitHub GraphQL.</desc>',
+        '  <rect width="100%" height="233" fill="#0c1019" rx="12"/>',
         '  <g font-family="monospace" font-size="18" fill="#c3cbd7">',
         f'    <text x="22" y="30" fill="#faf4ef" font-size="25">{total} contributions</text>',
         f'    <text x="{width - 23}" y="30" text-anchor="end">{html.escape(start_date.strftime("%d %b %Y"))} – {html.escape(end_date.strftime("%d %b %Y"))}</text>',
-        f'    <text x="22" y="239" font-size="16">Updated {html.escape(last_updated)}</text>',
+        f'    <text x="22" y="220" font-size="16">Updated {html.escape(last_updated)}</text>',
     ]
 
     seen_months = set()
@@ -164,12 +164,11 @@ def generate_svg(calendar: Mapping[str, object], last_updated: str) -> str:
     lines.extend([
         '  </g>',
         '  <g aria-label="Animated crimson spider" opacity="0.95">',
-        f'    <path d="M220 228H{width-24}" stroke="#38445a"/>',
-        '    <g transform="translate(255 226)">',
-        '      <animateTransform attributeName="transform" type="translate"',
-        f'        values="255 226;{width-60} 226;255 226" dur="28s" keyTimes="0;.5;1"',
-        '        calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>',
-        '      <g fill="none" stroke="#ff8186" stroke-width="2.4" stroke-linecap="round">',
+        '    <g>',
+        '      <animateMotion dur="36s" repeatCount="indefinite" calcMode="paced"',
+        '        path="M65 133 C160 62 210 200 330 134 S480 92 555 125 S660 195 760 126 S932 101 900 148 S765 174 680 126 S535 90 440 152 S290 160 215 116 S103 105 65 133 Z"/>',
+        '      <g transform="scale(.74)" stroke="#160d19" stroke-width="2">',
+        '      <g fill="none" stroke="#ffabb0" stroke-width="3" stroke-linecap="round">',
         '        <path d="M-4-5L-15-10L-19-17 M-6 2L-19 6L-22 14 M5-1L18-6L24-2 M5 6L13 11L15 18">',
         '          <animateTransform attributeName="transform" type="rotate" values="-7;7;-7" dur=".55s" repeatCount="indefinite"/>',
         '        </path>',
@@ -179,8 +178,9 @@ def generate_svg(calendar: Mapping[str, object], last_updated: str) -> str:
         '      </g>',
         '      <ellipse cy="4" rx="8" ry="10" fill="#ed334f"/>',
         '      <circle cy="-7" r="6" fill="#ff6268"/>',
-        '      <path d="M-4-9L-1-8V-6L-4-7 M4-9L1-8V-6L4-7" fill="white"/>',
-        '      <path d="M-4 1L4 9H-4L4 1Z" fill="#43122a"/>',
+        '      <path d="M-4-9L-1-8V-6L-4-7 M4-9L1-8V-6L4-7" fill="white" stroke="none"/>',
+        '      <path d="M-4 1L4 9H-4L4 1Z" fill="#43122a" stroke="none"/>',
+        '      </g>',
         '    </g>',
         '  </g>',
         '</svg>',

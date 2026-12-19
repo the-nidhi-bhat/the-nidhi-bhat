@@ -1,16 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" role="img">
-<title>Selected work · six stops</title>
-<rect width="560" height="150" rx="10" fill="#0b101a"/>
-<g font-family="monospace" fill="#f6f2eb">
-<text x="21" y="33" font-size="18" fill="#ff7179">●  NIDHI.EXE   /   BELAGAVI</text>
-<text x="450" y="33" font-size="18" fill="#a7bedc">01—06</text><path d="M21 50H539" stroke="#344258"/><g opacity="1"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1" keyTimes="0;.333;.667;1" dur="12s" repeatCount="indefinite"/>
-<text x="22" y="83" font-size="21" fill="#96e5cf">$ ls work/01</text>
-<text x="22" y="124" font-size="21" fill="#f6f2eb">01  Earth Pulse</text>
-<text x="262" y="124" font-size="21" fill="#f6f2eb">02  Mindful Haven</text></g><g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;.333;.667;1" dur="12s" repeatCount="indefinite"/>
-<text x="22" y="83" font-size="21" fill="#96e5cf">$ ls work/02</text>
-<text x="22" y="124" font-size="21" fill="#f6f2eb">03  NIVARAN AI</text>
-<text x="262" y="124" font-size="21" fill="#f6f2eb">04  LegalX</text></g><g opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0" keyTimes="0;.333;.667;1" dur="12s" repeatCount="indefinite"/>
-<text x="22" y="83" font-size="21" fill="#96e5cf">$ ls work/03</text>
-<text x="22" y="124" font-size="21" fill="#f6f2eb">05  FairHold</text>
-<text x="262" y="124" font-size="21" fill="#f6f2eb">06  RSA Cryptography</text></g><rect x="174" y="65" width="11" height="21" fill="#96e5cf"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 144" role="img">
+<title>Open Nidhi’s GitHub repositories</title>
+<defs>
+  <clipPath id="typing"><rect x="264" y="43" width="330" height="35">
+    <animate attributeName="width" values="0;0;270;270;0" keyTimes="0;.05;.36;.96;1" dur="10s" repeatCount="indefinite"/>
+  </rect></clipPath>
+</defs>
+<rect width="660" height="144" rx="13" fill="#0b0e17"/>
+<g font-family="Consolas, monospace">
+  <circle cx="24" cy="20" r="5" fill="#ff676f"/><circle cx="42" cy="20" r="5" fill="#efbe84"/><circle cx="60" cy="20" r="5" fill="#86d8bd"/>
+  <text x="330" y="25" text-anchor="middle" font-size="16" fill="#a8b4ca">~/projects</text>
+  <path d="M0 38H660" stroke="#263044"/>
+  <text x="20" y="70" font-size="22" fill="#9ce6d4">nidhi@belagavi <tspan fill="#ff737d">~ $</tspan></text>
+  <text x="264" y="70" font-size="22" textLength="266" lengthAdjust="spacingAndGlyphs" fill="#f6f1ed" clip-path="url(#typing)">gh repo list --limit 6</text>
+  <rect x="534" y="52" width="10" height="22" fill="#ff737d">
+    <animate attributeName="x" values="264;264;534;534;264" keyTimes="0;.05;.36;.96;1" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="20" y="117" font-size="21" fill="#adbfdb">Browse repositories <tspan fill="#ff737d">↗</tspan></text>
+</g>
+</svg>

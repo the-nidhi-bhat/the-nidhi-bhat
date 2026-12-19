@@ -13,7 +13,7 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 
 [01 Work](#selected-work) · [02 Engineering](#behind-the-builds) · [03 Tools](#technologies-i-use) · [04 Departures](#tokyo-departure-board) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
 
-<img src="assets/night-line/terminal.svg" width="100%" alt="Six projects in three pairs, listed below"/>
+<a href="https://github.com/the-nidhi-bhat?tab=repositories"><img src="assets/night-line/terminal.svg" width="100%" alt="Browse Nidhi’s repositories on GitHub"/></a>
 
 ## Selected work
 
@@ -93,6 +93,6 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 
 <a href="https://github.com/the-nidhi-bhat"><img width="100%" src="assets/night-line/activity.svg" alt="Automatically updated GitHub contribution calendar with accurate contribution counts and a moving crimson spider"/></a>
 
-[View the full calendar](assets/night-line/activity.svg) · [Daily GraphQL refresh](docs/activity-calendar.md)
+[View the full calendar](assets/night-line/activity.svg) · [How activity refreshes](docs/activity-calendar.md)
 
-<a href="https://nidhi-portfolio-rosy.vercel.app/"><img width="100%" src="assets/night-line/last-train.svg" alt="Cinematic last train leaving Tokyo, with NIDHI.EXE — Still Building."/></a>
+<a href="https://nidhi-portfolio-rosy.vercel.app/"><img width="100%" src="assets/night-line/last-train.gif" alt="Nidhi. Still building. See you on the next train. Open portfolio."/></a>
