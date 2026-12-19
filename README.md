@@ -99,9 +99,9 @@ My work spans web engineering, policy-aware interfaces, evidence-led application
 
 [Three-minute walkthrough ↗](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
 
-## Technical arsenal
+## Technologies I Use
 
-<img src="assets/night-line/technical-arsenal.svg" width="100%" alt="Retro engineering console showing demonstrated technologies and active areas of exploration"/>
+<img src="assets/night-line/technologies.svg" width="100%" alt="Technologies I use: verified monochrome technology logos across ten categories, including motion, 3D, frontend, backend, AI and developer delivery"/>
 
 ## Tokyo Departure Board
 
