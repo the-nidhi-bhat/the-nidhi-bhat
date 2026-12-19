@@ -130,10 +130,17 @@ def generate_svg(calendar: Mapping[str, object], last_updated: str) -> str:
         f'  <desc id="desc">{total} contributions from {html.escape(start_date.isoformat())} to {html.escape(end_date.isoformat())}. Updated from GitHub GraphQL.</desc>',
         '  <rect width="100%" height="233" fill="#0c1019" rx="12"/>',
         '  <g font-family="monospace" font-size="18" fill="#c3cbd7">',
-        f'    <text x="22" y="30" fill="#faf4ef" font-size="25">{total} contributions</text>',
+        f'    <text x="22" y="30" fill="#faf4ef" font-size="29">{total:,} contributions</text>',
         f'    <text x="{width - 23}" y="30" text-anchor="end">{html.escape(start_date.strftime("%d %b %Y"))} – {html.escape(end_date.strftime("%d %b %Y"))}</text>',
-        f'    <text x="22" y="220" font-size="16">Updated {html.escape(last_updated)}</text>',
+        f'    <text x="22" y="220" font-size="18">Updated {html.escape(last_updated)}</text>',
     ]
+
+    for day_index, label in [(1, "M"), (3, "W"), (5, "F")]:
+        lines.append(f'<text x="16" y="{top + day_index * step_y + 12}" font-size="15">{label}</text>')
+    lines.append(f'<text x="{width-242}" y="220">Less</text>')
+    for index, color in enumerate(COLORS):
+        lines.append(f'<rect x="{width-185+index*21}" y="205" width="16" height="16" rx="3" fill="{color}"/>')
+    lines.append(f'<text x="{width-72}" y="220">More</text>')
 
     seen_months = set()
     for week_index, week in enumerate(weeks):

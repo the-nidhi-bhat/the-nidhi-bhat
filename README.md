@@ -85,8 +85,6 @@ Our Earth Pulse team was a **Local Galactic Winner at NASA Space Apps 2026**. My
 
 ## GitHub activity
 
-<a href="https://github.com/the-nidhi-bhat"><img width="100%" src="assets/night-line/activity.svg" alt="Automatically updated GitHub contribution calendar with accurate contribution counts and a moving crimson spider"/></a>
-
-[View the full calendar](assets/night-line/activity.svg) · [How activity refreshes](docs/activity-calendar.md)
+<a href="assets/night-line/activity.svg"><img width="100%" src="assets/night-line/activity.svg" alt="Open the full GitHub contribution calendar. Brighter squares indicate more contributions."/></a>
 
 <a href="https://nidhi-portfolio-rosy.vercel.app/"><img width="100%" src="assets/night-line/last-train.gif" alt="Nidhi. Still building. See you on the next train. Open portfolio."/></a>
