@@ -16,6 +16,17 @@ class ProfileTests(unittest.TestCase):
         for path in (ROOT / "assets/night-line").iterdir():
             self.assertIn(path.name, README)
 
+    def test_project_gallery(self):
+        section = README.split("## Selected work\n")[1].split("\n## Behind the builds")[0]
+        images = re.findall(r'src="([^"]+)"', section)
+        self.assertEqual(images, [f"assets/night-line/art{i}.gif" for i in range(6)])
+        self.assertNotIn("![", section)
+        for path in images:
+            data = (ROOT / path).read_bytes()
+            self.assertEqual(data[:6], b"GIF89a")
+            self.assertEqual(data[6:10], b"\x20\x03\x2c\x01")
+            self.assertIn(b"NETSCAPE2.0\x03\x01\x00\x00", data)
+
     def test_station_links(self):
         headings = [s.lower().replace(" ", "-") for s in re.findall(r"^## (.+)$", README, re.M)]
         stops = re.findall(r"\]\(#([^)]+)\)", README)

@@ -1,4 +1,4 @@
-<img width="100%" src="assets/night-line/hero.gif" alt="Nidhi · Software, applied AI and design · a moving train crosses a Tokyo night skyline"/>
+<img width="100%" src="assets/night-line/hero.gif" alt="Nidhi · Somewhere between code and curiosity. · a moving train crosses a Tokyo night skyline"/>
 
 <p align="center">
   <a href="https://nidhi-portfolio-rosy.vercel.app/"><b>Portfolio</b></a>
@@ -7,29 +7,25 @@
   · <a href="https://github.com/the-nidhi-bhat?tab=repositories">Repositories</a>
 </p>
 
-I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build full-stack apps and work on the parts people have to trust. Where did this forecast come from? Who can close a civic complaint? What stays on your device?
+I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build full-stack apps around questions of trust. Where did this forecast come from? Who can close a civic complaint? What stays on your device?
 
 I work on AI tools for reviewing evidence and use animation to make changes in data easier to follow. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
 
 [01 Work](#selected-work) · [02 Engineering](#behind-the-builds) · [03 Tools](#technologies-i-use) · [04 Departures](#tokyo-departure-board) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
 
-## Selected work
-
 <img src="assets/night-line/terminal.svg" width="100%" alt="Six projects in three pairs, listed below"/>
+
+## Selected work
 
 ### 01　Earth Pulse
 
-<img src="assets/night-line/art0.gif" width="100%" alt="Rotating crimson globe with an orbiting observation point"/>
+<img src="assets/night-line/art0.gif" width="100%" alt="A rotating globe of crimson coastline dots with pulsing observation markers and an illustrative trend line."/>
 
-**Can two neighboring places be getting wetter and drier at the same time?** Earth Pulse compares local trends across four decades of rainfall, temperature and vegetation. Its offline demo labels simulated data.
-
-[![Earth Pulse home and the case-study map with trend charts](assets/night-line/product0.gif)](https://earth-pulse-kkud.vercel.app/)
+**Why is one place getting wetter while its neighbor dries out?** Earth Pulse compares local trends across four decades of rainfall, temperature and vegetation. Its offline demo labels simulated data.
 
 I contributed the [responsive landing page](https://github.com/cyberhatc/earth-pulse/pull/1) and [graphite visual system](https://github.com/cyberhatc/earth-pulse/pull/2) to the team project.
 
 [Explore Earth Pulse](https://earth-pulse-kkud.vercel.app/) · [Source](https://github.com/cyberhatc/earth-pulse)
-
-Python · React · Leaflet
 
 ### 02　Mindful Haven
 
@@ -37,15 +33,11 @@ Python · React · Leaflet
 
 **Take a breath before writing a word.** Start with a breathing exercise, record a mood or open a private journal. Guest mode uses fictional entries so you can try the dashboard without sharing a personal story.
 
-[![Mindful Haven home and the mood, journaling and yoga tools](assets/night-line/product1.gif)](https://mind-haven-rouge.vercel.app/)
-
 [Try Mindful Haven](https://mind-haven-rouge.vercel.app/) · [Source](https://github.com/the-nidhi-bhat/Mind-Haven) · [Screenshots](https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots)
-
-Next.js · Firebase · Gemini
 
 ### 03　NIVARAN AI
 
-<img src="assets/night-line/art2.gif" width="480" alt="NIVARAN AI animated overview of civic technology"/>
+<img src="assets/night-line/art2.gif" width="100%" alt="A citizen reports a problem. AI triage routes it to an officer, then the citizen verifies the repair."/>
 
 Citizens can challenge a repair and follow the evidence through a multilingual review.
 
@@ -53,7 +45,7 @@ Citizens can challenge a repair and follow the evidence through a multilingual r
 
 ### 04　LegalX
 
-<img src="assets/night-line/art3.gif" width="480" alt="LegalX animated overview of agreement review"/>
+<img src="assets/night-line/art3.gif" width="100%" alt="Two documents scan line by line until the highlighted terms match."/>
 
 The Python engine checks contract terms against executable parameters. Approvals belong to a specific version.
 
@@ -61,7 +53,7 @@ The Python engine checks contract terms against executable parameters. Approvals
 
 ### 05　FairHold
 
-<img src="assets/night-line/art4.gif" width="480" alt="FairHold animated overview of milestone payments"/>
+<img src="assets/night-line/art4.gif" width="100%" alt="A locked milestone moves through verification to simulated release."/>
 
 A seller submits proof and a buyer reviews it. The guided demo simulates payments.
 
@@ -69,7 +61,7 @@ A seller submits proof and a buyer reviews it. The guided demo simulates payment
 
 ### 06　RSA Cryptography
 
-<img src="assets/night-line/art5.gif" width="480" alt="RSA Cryptography animated overview of interactive mathematics"/>
+<img src="assets/night-line/art5.gif" width="100%" alt="A toy RSA example maps 7 to 13 with a public key and back to 7 with a private key, modulo 33."/>
 
 A university exhibition that lets visitors follow key generation, encryption and decryption.
 
@@ -79,18 +71,18 @@ A university exhibition that lets visitors follow key generation, encryption and
 
 <img src="assets/night-line/transfers.svg" width="100%" alt="NIVARAN routes citizen reports through officers to review. FairHold routes proof to buyers for approval."/>
 
-**NIVARAN AI · What happens when a citizen disputes a repair?** Four Next.js views share a FastAPI service. Role checks control who can act, and the SQLite demo keeps evidence and disputes with the original case. [Follow the four roles](https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md) · [Architecture](assets/night-line/nivaran-architecture.svg)
+**NIVARAN AI** keeps disputes and evidence on one case in SQLite. Four Next.js views share the same FastAPI permission checks. [Follow the four roles](https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md) · [Architecture](assets/night-line/nivaran-architecture.svg)
 
-**FairHold · Does uploading proof release a payment?** Submission and buyer approval are separate steps on one milestone. The demo lets you switch sides and see exactly which decision is pending. [Watch the walkthrough](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
+**FairHold** separates proof of work from buyer approval. Switch sides in the demo to see who needs to act next. [Watch the walkthrough](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
 
 ## Technologies I Use
 
 <picture>
   <source media="(max-width: 900px)" srcset="assets/night-line/technologies-mobile.svg"/>
-  <img src="assets/night-line/technologies.svg" width="100%" alt="Ten groups of tools from Python and TypeScript to GSAP, Three.js, FastAPI, PostgreSQL, scikit-learn, Playwright and Actions. Full text and source evidence below."/>
+  <img src="assets/night-line/technologies.svg" width="100%" alt="Six groups of tools from Python and TypeScript to GSAP, Three.js, FastAPI, PostgreSQL, scikit-learn, Playwright and Actions. Full text and source evidence below."/>
 </picture>
 
-[Text inventory and implementation evidence](docs/technology-inventory.json) · Exploring Drei and Figma
+[Full inventory and source evidence](docs/technology-inventory.json) · Exploring Drei and Figma
 
 ## Tokyo Departure Board
 
@@ -100,18 +92,12 @@ A university exhibition that lets visitors follow key generation, encryption and
 
 ## Inside my workspace
 
-Watch the corridor behind the infinity loop. The three windows share a rhythm, from the falling characters to the signal trace.
-
 <img width="100%" src="assets/night-line/desk.gif" alt="Animated retro desk with an infinite corridor, falling matrix characters, signal graphs and overlapping windows"/>
 
 ## GitHub activity
 
 <a href="https://github.com/the-nidhi-bhat"><img width="100%" src="assets/night-line/activity.svg" alt="Automatically updated GitHub contribution calendar with accurate contribution counts and a moving crimson spider"/></a>
 
-<sub>GitHub GraphQL · Scheduled daily at 06:17 UTC</sub>
-
-[View the full calendar](assets/night-line/activity.svg) · [How it updates](docs/activity-calendar.md)
-
-## Last train
+[View the full calendar](assets/night-line/activity.svg) · [Daily GraphQL refresh](docs/activity-calendar.md)
 
 <a href="https://nidhi-portfolio-rosy.vercel.app/"><img width="100%" src="assets/night-line/last-train.svg" alt="Cinematic last train leaving Tokyo, with NIDHI.EXE — Still Building."/></a>

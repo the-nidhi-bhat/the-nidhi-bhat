@@ -7,7 +7,7 @@ Baseline b3da3eb was the merged PR #10 head. The branch first reapplies the reve
 1. Hero — present. Keep the 144-frame train, tower, skyline, billboard and contacts.
 2. Introduction — partial. Connect the work to concrete questions about evidence, privacy and decisions.
 3. Selected work — partial. Preserve six loops and links. Replace narrow columns with numbered stops.
-4. Product previews — missing. Capture public Earth Pulse and Mindful Haven screens in clean browser contexts.
+4. Concept animation — partial. Replace the six smaller loops with original GIFs. Earth Pulse uses [Natural Earth land geometry](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/) projected onto a rotating sphere. Pulses and waveforms are illustrative. No project UI is embedded.
 5. Behind the builds — partial. Show the two review paths together and retain the detailed diagram.
 6. Inventory — broken. Labels collided and the old builder depended on a personal temporary directory. Use one inventory, two widths and checked-in paths.
 7. Departures — partial. Replace the animated underline with a moving stop indicator. The NASA result comes from the author's profile and brief, not an independent organizer listing. The RSA repository records third prize. Portfolio source records the GDG term.
@@ -33,6 +33,6 @@ Reviewed the ten profile README sources through GitHub's contents API. No refere
 
 The scan covered the account repository listing, available nonempty default branches and the Earth Pulse collaboration. It compared imports, implementation markers, tests, config, dependency declarations and deployment files. This is a curated technology inventory, not an attribution claim for every dependency in a team repository. One evidence location is listed per entry. Private names and paths are withheld. Blank Java and DS project stubs did not establish C, C++ or Java use. Experimental dependencies alone do not earn a place on the strips.
 
-Run `python scripts/generate_technologies.py` from the repository root. Monochrome brand paths come from [Simple Icons 16.41.0](https://github.com/simple-icons/simple-icons/tree/16.41.0) ([CC0](https://github.com/simple-icons/simple-icons/blob/16.41.0/LICENSE.md)). Marks belong to their respective owners. A railway diamond denotes a text label without a brand glyph.
+Run `python scripts/generate_technologies.py` from the repository root. Monochrome brand paths come from [Simple Icons 16.41.0](https://github.com/simple-icons/simple-icons/tree/16.41.0) ([CC0](https://github.com/simple-icons/simple-icons/blob/16.41.0/LICENSE.md)). Marks belong to their respective owners. The gallery groups 24 primary marks and supporting labels into six sections. The evidence file retains all ten audit categories.
 
 Essential descriptions and links are independent of motion. GitHub controls GIF playback. The profile does not add playback controls.
