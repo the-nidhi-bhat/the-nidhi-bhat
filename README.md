@@ -11,7 +11,7 @@ I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belaga
 
 I work on AI tools for reviewing evidence and use animation to make changes in data easier to follow. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
 
-[01 Work](#selected-work) · [02 Engineering](#behind-the-builds) · [03 Tools](#technologies-i-use) · [04 Departures](#tokyo-departure-board) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
+[01 Work](#selected-work) · [02 After hours](#after-hours) · [03 Tools](#technologies-i-use) · [04 Milestones](#milestones) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
 
 <a href="https://github.com/the-nidhi-bhat?tab=repositories"><img src="assets/night-line/terminal.svg" width="100%" alt="Browse Nidhi’s repositories on GitHub"/></a>
 
@@ -37,7 +37,7 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 <strong>03 NIVARAN AI</strong><br/>
 <img src="assets/night-line/art2.gif" width="100%" alt="A citizen reports a problem. AI triage routes it to an officer, then the citizen verifies the repair."/>
 <p>Report a repair, review evidence and challenge the result in multiple languages.</p>
-<a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a>
+<a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a> · <a href="assets/night-line/nivaran-architecture.svg">Architecture</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md">Roles</a>
 </td>
 <td width="50%" valign="top">
 <strong>04 LegalX</strong><br/>
@@ -51,7 +51,7 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 <strong>05 FairHold</strong><br/>
 <img src="assets/night-line/art4.gif" width="100%" alt="A locked milestone moves through verification to simulated release."/>
 <p>Review milestone evidence before releasing a simulated payment.</p>
-<a href="https://fairhold-beta.vercel.app/demo">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a>
+<a href="https://fairhold-beta.vercel.app/demo">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a> · <a href="https://www.youtube.com/watch?v=DvCpRhXJ6VQ">Video</a>
 </td>
 <td width="50%" valign="top">
 <strong>06 RSA Cryptography</strong><br/>
@@ -62,13 +62,9 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 </tr>
 </table>
 
-## Behind the builds
+## After hours
 
-<img src="assets/night-line/transfers.svg" width="100%" alt="NIVARAN routes citizen reports through officers to review. FairHold routes proof to buyers for approval."/>
-
-**NIVARAN AI** keeps disputes and evidence on one case in SQLite. Four Next.js views share the same FastAPI permission checks. [Follow the four roles](https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md) · [Architecture](assets/night-line/nivaran-architecture.svg)
-
-**FairHold** separates proof of work from buyer approval. Switch sides in the demo to see who needs to act next. [Watch the walkthrough](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
+<a href="https://oblivion-silk.vercel.app/"><img width="100%" src="assets/night-line/oblivion.svg" alt="Enter OBLIVION, my interactive story. Nine million people lived here. Why are you the only heat signature?"/></a>
 
 ## Technologies I Use
 
@@ -79,7 +75,7 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 
 [Full inventory and source evidence](docs/technology-inventory.json) · Exploring Drei and Figma
 
-## Tokyo Departure Board
+## Milestones
 
 <img src="assets/night-line/departure-board.svg" width="100%" alt="NASA Space Apps 2026 Local Galactic Winner with Earth Pulse, third prize at the National Mathematics Day university exhibition for RSA, and GDG on Campus VTU Belagavi co-organizer for 2026–27."/>
 
