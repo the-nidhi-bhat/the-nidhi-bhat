@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 108" role="img">
+<title>28 Public repos · 22 Stars · 14 Followers</title>
+<rect width="540" height="108" rx="10" fill="#0b0e17"/>
+<path d="M180 23V85M360 23V85" stroke="#2d3748"/>
+<g transform="translate(90 0)" text-anchor="middle">
+<path transform="translate(-42 27)" d="M3 3H20V21H3ZM7 3V21M11 8H16" fill="none" stroke="#9dbff7" stroke-width="2" stroke-linejoin="round"/>
+<text x="17" y="51" font-family="monospace" font-size="32" font-weight="bold" fill="#faf5ef">28</text>
+<text y="84" font-family="Arial,sans-serif" font-size="21" fill="#bdc9dc">Public repos</text></g>
+<g transform="translate(270 0)" text-anchor="middle">
+<path transform="translate(-42 27)" d="M12 1L15 8L23 9L17 15L18 23L12 19L5 23L7 15L1 9L9 8Z" fill="none" stroke="#ff737f" stroke-width="2" stroke-linejoin="round"/>
+<text x="17" y="51" font-family="monospace" font-size="32" font-weight="bold" fill="#faf5ef">22</text>
+<text y="84" font-family="Arial,sans-serif" font-size="21" fill="#bdc9dc">Stars</text></g>
+<g transform="translate(450 0)" text-anchor="middle">
+<path transform="translate(-42 27)" d="M17 7A5 5 0 1 1 7 7A5 5 0 1 1 17 7M2 22Q3 10 12 14Q21 10 22 22" fill="none" stroke="#98e7cc" stroke-width="2" stroke-linejoin="round"/>
+<text x="17" y="51" font-family="monospace" font-size="32" font-weight="bold" fill="#faf5ef">14</text>
+<text y="84" font-family="Arial,sans-serif" font-size="21" fill="#bdc9dc">Followers</text></g>
+</svg>

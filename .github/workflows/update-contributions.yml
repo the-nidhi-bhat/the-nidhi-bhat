@@ -3,7 +3,7 @@ name: Update GitHub contribution calendar
 on:
   push:
     branches: [main, feature/profile-production-upgrade]
-    paths-ignore: [assets/night-line/activity.svg]
+    paths-ignore: [assets/night-line/activity.svg, assets/night-line/stats.svg]
   pull_request:
     branches: [main]
   schedule:
@@ -51,7 +51,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-        run: python scripts/generate_activity.py
+        run: |
+          python scripts/generate_activity.py
+          python scripts/generate_stats.py
 
       - name: Validate generated SVG
         run: |
@@ -62,11 +64,11 @@ jobs:
         run: |
           git config user.name "Nidhi Bhat"
           git config user.email "210823145+the-nidhi-bhat@users.noreply.github.com"
-          if git diff --quiet -- assets/night-line/activity.svg; then
+          if git diff --quiet -- assets/night-line/activity.svg assets/night-line/stats.svg; then
             echo "Contribution SVG unchanged; no commit created."
             exit 0
           fi
-          git add assets/night-line/activity.svg
+          git add assets/night-line/activity.svg assets/night-line/stats.svg
           git diff --cached --check
           git diff --cached --stat
           git commit -m "Update GitHub contribution calendar"

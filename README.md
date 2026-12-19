@@ -11,7 +11,7 @@ I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belaga
 
 I work on AI tools for reviewing evidence and use animation to make changes in data easier to follow. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
 
-[01 Work](#selected-work) · [02 After hours](#after-hours) · [03 Tools](#technologies-i-use) · [04 Milestones](#milestones) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
+[01 Work](#selected-work) · [02 Stats](#github-stats) · [03 Tools](#technologies-i-use) · [04 Milestones](#milestones) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
 
 <a href="https://github.com/the-nidhi-bhat?tab=repositories"><img src="assets/night-line/terminal.svg" width="100%" alt="Browse Nidhi’s repositories on GitHub"/></a>
 
@@ -62,9 +62,9 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 </tr>
 </table>
 
-## After hours
+## GitHub stats
 
-<a href="https://oblivion-silk.vercel.app/"><img width="100%" src="assets/night-line/oblivion.svg" alt="Enter OBLIVION, my interactive story. Nine million people lived here. Why are you the only heat signature?"/></a>
+<a href="https://github.com/the-nidhi-bhat?tab=repositories"><img width="100%" src="assets/night-line/stats.svg" alt="Public repositories, stars earned on original repositories and GitHub followers"/></a>
 
 ## Technologies I Use
 
