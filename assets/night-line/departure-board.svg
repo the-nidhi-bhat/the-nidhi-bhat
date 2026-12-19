@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 349" role="img">
+<title>Recognition and campus leadership</title>
+<rect width="560" height="349" rx="10" fill="#0b101a"/>
+<g font-family="monospace" fill="#f6f2eb">
+<text x="23" y="36" font-size="24" fill="#ff7179">DEPARTURES</text>
+<text x="317" y="36" font-size="21" fill="#a7bedc">VTU  /  BELAGAVI</text><path d="M28 92V286" stroke="#733446" stroke-width="4"/>
+<path d="M19 56H540" stroke="#334058"/><circle cx="28" cy="92" r="8" fill="#101623" stroke="#ff7179" stroke-width="3"/>
+<text x="57" y="92" font-size="20" fill="#a7bedc">NASA SPACE APPS  2026</text>
+<text x="57" y="124" font-size="21" fill="#f6f2eb">Earth Pulse · Local Galactic Winner</text><rect x="503" y="75" width="29" height="14" fill="#96e5cf"><animate attributeName="opacity" values="1;0.15;0.15;1" dur="9s" repeatCount="indefinite"/></rect>
+<path d="M19 153H540" stroke="#334058"/><circle cx="28" cy="189" r="8" fill="#101623" stroke="#ff7179" stroke-width="3"/>
+<text x="57" y="189" font-size="20" fill="#a7bedc">NATIONAL MATHEMATICS DAY</text>
+<text x="57" y="221" font-size="21" fill="#f6f2eb">RSA · Third prize, university exhibit</text><rect x="503" y="172" width="29" height="14" fill="#96e5cf"><animate attributeName="opacity" values="0.15;1;0.15;0.15" dur="9s" repeatCount="indefinite"/></rect>
+<path d="M19 250H540" stroke="#334058"/><circle cx="28" cy="286" r="8" fill="#101623" stroke="#ff7179" stroke-width="3"/>
+<text x="57" y="286" font-size="20" fill="#a7bedc">GDG ON CAMPUS  2026–27</text>
+<text x="57" y="318" font-size="21" fill="#f6f2eb">Co-organizer · VTU Belagavi</text><rect x="503" y="269" width="29" height="14" fill="#96e5cf"><animate attributeName="opacity" values="0.15;0.15;1;0.15" dur="9s" repeatCount="indefinite"/></rect><circle cx="28" cy="92" r="6" fill="#fff"><animate attributeName="cy" values="92;92;189;189;286;286;92" keyTimes="0;.23;.33;.56;.66;.88;1" dur="9s" repeatCount="indefinite"/></circle>
+</g></svg>

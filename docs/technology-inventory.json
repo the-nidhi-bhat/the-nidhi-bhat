@@ -1,0 +1,614 @@
+[
+  {
+    "technology": "Python",
+    "category": "Languages & Core",
+    "status": "Used",
+    "repository": "Gridline",
+    "evidence": "manage.py",
+    "icon": "python"
+  },
+  {
+    "technology": "JavaScript",
+    "category": "Languages & Core",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "seed.js",
+    "icon": "javascript"
+  },
+  {
+    "technology": "TypeScript",
+    "category": "Languages & Core",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "src/App.tsx",
+    "icon": "typescript"
+  },
+  {
+    "technology": "SQL",
+    "category": "Languages & Core",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "supabase/seed.sql",
+    "icon": null
+  },
+  {
+    "technology": "HTML",
+    "category": "Languages & Core",
+    "status": "Used",
+    "repository": "liminal",
+    "evidence": "med.html",
+    "icon": "html5"
+  },
+  {
+    "technology": "CSS",
+    "category": "Languages & Core",
+    "status": "Used",
+    "repository": "cryptography-rsa",
+    "evidence": "index.css",
+    "icon": "css"
+  },
+  {
+    "technology": "React",
+    "category": "Frontend engineering",
+    "status": "Used",
+    "repository": "Invox",
+    "evidence": "src/App.jsx",
+    "icon": "react"
+  },
+  {
+    "technology": "Next.js",
+    "category": "Frontend engineering",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "app/layout.tsx",
+    "icon": "nextdotjs"
+  },
+  {
+    "technology": "Vite",
+    "category": "Frontend engineering",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "vite.config.ts",
+    "icon": "vite"
+  },
+  {
+    "technology": "Tailwind",
+    "category": "Frontend engineering",
+    "status": "Used",
+    "repository": "Invox",
+    "evidence": "src/index.css",
+    "icon": "tailwindcss"
+  },
+  {
+    "technology": "React Router",
+    "category": "Frontend engineering",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "src/App.tsx",
+    "icon": "reactrouter"
+  },
+  {
+    "technology": "Zod",
+    "category": "Frontend engineering",
+    "status": "Used",
+    "repository": "Mind-Haven",
+    "evidence": "src/lib/auth.ts",
+    "icon": "zod"
+  },
+  {
+    "technology": "GSAP",
+    "category": "Motion & Animation",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "src/Landing.jsx",
+    "icon": "gsap"
+  },
+  {
+    "technology": "ScrollTrigger",
+    "category": "Motion & Animation",
+    "status": "Used",
+    "repository": "earth-pulse",
+    "evidence": "web/src/hooks/useLandingScroll.ts",
+    "icon": null
+  },
+  {
+    "technology": "Framer Motion",
+    "category": "Motion & Animation",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "src/Landing.jsx",
+    "icon": null
+  },
+  {
+    "technology": "Anime.js",
+    "category": "Motion & Animation",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "src/Landing.jsx",
+    "icon": "animedotjs"
+  },
+  {
+    "technology": "Lenis",
+    "category": "Motion & Animation",
+    "status": "Used",
+    "repository": "earth-pulse",
+    "evidence": "web/src/hooks/useLandingScroll.ts",
+    "icon": null
+  },
+  {
+    "technology": "SVG motion",
+    "category": "Motion & Animation",
+    "status": "Used",
+    "repository": "liminal",
+    "evidence": "pet-park.html",
+    "icon": "svg"
+  },
+  {
+    "technology": "Three.js",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "src/components/Sculpture.tsx",
+    "icon": "threedotjs"
+  },
+  {
+    "technology": "WebGL",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "OBLIVION",
+    "evidence": "assets/js/scene.js",
+    "icon": "webgl"
+  },
+  {
+    "technology": "GLSL",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "OBLIVION",
+    "evidence": "assets/js/scene.js",
+    "icon": null
+  },
+  {
+    "technology": "Canvas",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "SKY-PREDICT-JARVIS",
+    "evidence": "index.js",
+    "icon": null
+  },
+  {
+    "technology": "Chart.js",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "Mind-Haven",
+    "evidence": "src/features/pomodoro.ts",
+    "icon": "chartdotjs"
+  },
+  {
+    "technology": "Leaflet",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "mplads-sentinel",
+    "evidence": "frontend/app/(app)/map/page.tsx",
+    "icon": "leaflet"
+  },
+  {
+    "technology": "React Three Fiber",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "Private project",
+    "evidence": "Source usage of @react-three/fiber",
+    "icon": null
+  },
+  {
+    "technology": "ApexCharts",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "mplads-sentinel",
+    "evidence": "frontend/components/dashboard/RiskDistributionChart.tsx",
+    "icon": null
+  },
+  {
+    "technology": "Mermaid",
+    "category": "3D & Creative Coding",
+    "status": "Used",
+    "repository": "Codexmatrix-IBM-Bob-Hackathon",
+    "evidence": "frontend/src/screens/ArchitectureScreen.tsx",
+    "icon": "mermaid"
+  },
+  {
+    "technology": "Node.js",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "server.js",
+    "icon": "nodedotjs"
+  },
+  {
+    "technology": "Express",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "server.js",
+    "icon": "express"
+  },
+  {
+    "technology": "FastAPI",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "api/app/deps.py",
+    "icon": "fastapi"
+  },
+  {
+    "technology": "Django",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "Gridline",
+    "evidence": "teamwork/mail_auth.py",
+    "icon": "django"
+  },
+  {
+    "technology": "Flask",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "aiml/app.py",
+    "icon": "flask"
+  },
+  {
+    "technology": "Socket.IO",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "Codexmatrix-IBM-Bob-Hackathon",
+    "evidence": "server/index.js",
+    "icon": "socketdotio"
+  },
+  {
+    "technology": "Pydantic",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "nivaran-ai",
+    "evidence": "backend/app/auth.py",
+    "icon": "pydantic"
+  },
+  {
+    "technology": "GraphQL",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "the-nidhi-bhat",
+    "evidence": "scripts/generate_activity.py",
+    "icon": "graphql"
+  },
+  {
+    "technology": "Boto3",
+    "category": "Backend & APIs",
+    "status": "Used",
+    "repository": "Invox",
+    "evidence": "backend/src/services/bedrock_client.py",
+    "icon": null
+  },
+  {
+    "technology": "PostgreSQL",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "lib/db/index.ts",
+    "icon": "postgresql"
+  },
+  {
+    "technology": "SQLite",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "nivaran-ai",
+    "evidence": "backend/app/db.py",
+    "icon": "sqlite"
+  },
+  {
+    "technology": "Firebase",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "Mind-Haven",
+    "evidence": "src/lib/auth.ts",
+    "icon": "firebase"
+  },
+  {
+    "technology": "Supabase",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "src/lib/supabase.ts",
+    "icon": "supabase"
+  },
+  {
+    "technology": "SQLAlchemy",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "api/app/db.py",
+    "icon": "sqlalchemy"
+  },
+  {
+    "technology": "Alembic",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "api/alembic/env.py",
+    "icon": null
+  },
+  {
+    "technology": "Mongoose",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "seed.js",
+    "icon": "mongoose"
+  },
+  {
+    "technology": "JWT",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "middleware/auth.js",
+    "icon": "jsonwebtokens"
+  },
+  {
+    "technology": "Authlib",
+    "category": "Data & authentication",
+    "status": "Used",
+    "repository": "Gridline",
+    "evidence": "teamwork/google_auth.py",
+    "icon": null
+  },
+  {
+    "technology": "Gemini",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "Mind-Haven",
+    "evidence": "src/lib/gemini.ts",
+    "icon": "googlegemini"
+  },
+  {
+    "technology": "scikit-learn",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "Skill-Bridge-",
+    "evidence": "aiml/ai_engine.py",
+    "icon": "scikitlearn"
+  },
+  {
+    "technology": "NumPy",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "mplads-sentinel",
+    "evidence": "mplads-ml/src/evaluate.py",
+    "icon": "numpy"
+  },
+  {
+    "technology": "pandas",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "mplads-sentinel",
+    "evidence": "backend/data_service.py",
+    "icon": "pandas"
+  },
+  {
+    "technology": "SciPy",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "earth-pulse",
+    "evidence": "engine/trend.py",
+    "icon": "scipy"
+  },
+  {
+    "technology": "LangGraph",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "nivaran-ai",
+    "evidence": "backend/app/agents/langgraph_orchestration.py",
+    "icon": "langgraph"
+  },
+  {
+    "technology": "PyTorch",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "nivaran-ai",
+    "evidence": "scripts/benchmark_multilingual_models.py",
+    "icon": "pytorch"
+  },
+  {
+    "technology": "AWS Bedrock",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "Invox",
+    "evidence": "backend/src/services/bedrock_client.py",
+    "icon": null
+  },
+  {
+    "technology": "Gemini SDK",
+    "category": "AI & scientific data",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "supabase/functions/_shared/agrin.ts",
+    "icon": null
+  },
+  {
+    "technology": "Base UI",
+    "category": "Design & components",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "components/ui/tabs.tsx",
+    "icon": null
+  },
+  {
+    "technology": "shadcn/ui",
+    "category": "Design & components",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "components.json",
+    "icon": "shadcnui"
+  },
+  {
+    "technology": "Lucide",
+    "category": "Design & components",
+    "status": "Used",
+    "repository": "legalx",
+    "evidence": "app/page.tsx",
+    "icon": "lucide"
+  },
+  {
+    "technology": "Tailwind Merge",
+    "category": "Design & components",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "lib/utils.ts",
+    "icon": null
+  },
+  {
+    "technology": "clsx",
+    "category": "Design & components",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "lib/utils.ts",
+    "icon": null
+  },
+  {
+    "technology": "CVA",
+    "category": "Design & components",
+    "status": "Used",
+    "repository": "codexmatrix-redesign-abtalks",
+    "evidence": "components/ui/tabs.tsx",
+    "icon": null
+  },
+  {
+    "technology": "Vitest",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "src/test/setup.ts",
+    "icon": "vitest"
+  },
+  {
+    "technology": "Playwright",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "e2e/helpers.ts",
+    "icon": null
+  },
+  {
+    "technology": "axe-core",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "fairhold",
+    "evidence": "tests/accessibility.spec.ts",
+    "icon": null
+  },
+  {
+    "technology": "Lighthouse",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "Private project",
+    "evidence": "Source usage of lighthouse",
+    "icon": "lighthouse"
+  },
+  {
+    "technology": "pytest",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "api/tests/conftest.py",
+    "icon": "pytest"
+  },
+  {
+    "technology": "Testing Library",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "agrin-crop-advisor",
+    "evidence": "src/lib/strings.test.ts",
+    "icon": "testinglibrary"
+  },
+  {
+    "technology": "ESLint",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "fairhold",
+    "evidence": "eslint.config.mjs",
+    "icon": "eslint"
+  },
+  {
+    "technology": "ARIA live",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "OBLIVION",
+    "evidence": "index.html",
+    "icon": null
+  },
+  {
+    "technology": "Reduced motion",
+    "category": "Tests & accessibility",
+    "status": "Used",
+    "repository": "LEXORA-LegalX",
+    "evidence": "src/App.tsx",
+    "icon": null
+  },
+  {
+    "technology": "Git",
+    "category": "Tools & delivery",
+    "status": "Used",
+    "repository": "the-nidhi-bhat",
+    "evidence": ".github/workflows/update-contributions.yml",
+    "icon": "git"
+  },
+  {
+    "technology": "GitHub",
+    "category": "Tools & delivery",
+    "status": "Used",
+    "repository": "the-nidhi-bhat",
+    "evidence": ".github/workflows/update-contributions.yml",
+    "icon": "github"
+  },
+  {
+    "technology": "Actions",
+    "category": "Tools & delivery",
+    "status": "Used",
+    "repository": "fairhold",
+    "evidence": ".github/workflows/ci.yml",
+    "icon": "githubactions"
+  },
+  {
+    "technology": "Vercel",
+    "category": "Tools & delivery",
+    "status": "Used",
+    "repository": "Nidhi-Portfolio",
+    "evidence": "src/App.tsx",
+    "icon": "vercel"
+  },
+  {
+    "technology": "Docker",
+    "category": "Tools & delivery",
+    "status": "Used",
+    "repository": "earth-pulse",
+    "evidence": "Dockerfile",
+    "icon": "docker"
+  },
+  {
+    "technology": "GitHub Pages",
+    "category": "Tools & delivery",
+    "status": "Used",
+    "repository": "cryptography-rsa",
+    "evidence": "https://the-nidhi-bhat.github.io/cryptography-rsa/",
+    "icon": "githubpages"
+  },
+  {
+    "technology": "Drei",
+    "status": "Exploring",
+    "category": "Exploring",
+    "evidence": "Experimental package inventory"
+  },
+  {
+    "technology": "Figma",
+    "status": "Exploring",
+    "category": "Exploring",
+    "evidence": "Design workflow"
+  }
+]

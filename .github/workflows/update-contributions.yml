@@ -1,0 +1,73 @@
+name: Update GitHub contribution calendar
+
+on:
+  push:
+    branches: [main, feature/profile-production-upgrade]
+    paths-ignore: [assets/night-line/activity.svg]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-contributions-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests
+
+  update:
+    needs: validate
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python scripts/generate_activity.py
+
+      - name: Validate generated SVG
+        run: |
+          python -m unittest discover -s tests -p 'test_*.py'
+          python -c "import xml.etree.ElementTree as ET; ET.parse('assets/night-line/activity.svg')"
+
+      - name: Commit and push only if changed
+        run: |
+          git config user.name "Nidhi Bhat"
+          git config user.email "210823145+the-nidhi-bhat@users.noreply.github.com"
+          if git diff --quiet -- assets/night-line/activity.svg; then
+            echo "Contribution SVG unchanged; no commit created."
+            exit 0
+          fi
+          git add assets/night-line/activity.svg
+          git diff --cached --check
+          git diff --cached --stat
+          git commit -m "Update GitHub contribution calendar"
+          git push origin "HEAD:$GITHUB_REF"
