@@ -9,7 +9,7 @@
   <a href="https://github.com/the-nidhi-bhat?tab=followers"><img src="assets/night-line/link-followers.svg" alt="Followers"/></a>
 </p>
 
-I’m **Nidhi**, a full-stack developer studying Computer Science and Business Systems at **VTU Belagavi**. I build with TypeScript, React and Python. [**Résumé**](https://nidhi-portfolio-rosy.vercel.app/Nidhi_Resume.pdf)
+I’m **Nidhi**, a full-stack developer studying Computer Science and Business Systems at **VTU Belagavi**. I build with TypeScript, React and Python. [**Résumé**](https://github.com/the-nidhi-bhat/the-nidhi-bhat/blob/main/Nidhi%20Resume.pdf)
 
 Our Earth Pulse team was a **Local Galactic Winner at NASA Space Apps 2026**. My RSA exhibit took **third prize** on National Mathematics Day. I co-organize **GDG on Campus** at VTU.
 
