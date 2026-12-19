@@ -81,6 +81,19 @@ class ActivityGeneratorTests(unittest.TestCase):
             generate_svg(calendar, "2026-12-19"),
         )
 
+    def test_missing_day(self):
+        calendar = fixture_calendar()
+        calendar["weeks"][0]["contributionDays"].pop(0)
+        calendar["weeks"][1]["contributionDays"].pop(1)
+        with self.assertRaisesRegex(RuntimeError, "consecutive"):
+            validate_calendar(calendar)
+
+    def test_wrong_week_boundary(self):
+        calendar = fixture_calendar()
+        calendar["weeks"][1]["contributionDays"].insert(0, calendar["weeks"][0]["contributionDays"].pop())
+        with self.assertRaisesRegex(RuntimeError, "Sunday"):
+            validate_calendar(calendar)
+
     def test_duplicate_dates_are_rejected(self):
         calendar = fixture_calendar()
         calendar["weeks"][1]["contributionDays"].append(

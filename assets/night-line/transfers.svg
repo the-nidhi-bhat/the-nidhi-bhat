@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 296" role="img">
+<title>How evidence moves through two applications</title>
+<rect width="560" height="296" rx="10" fill="#0b101a"/>
+<g font-family="monospace" fill="#f6f2eb">
+<text x="24" y="38" font-size="21" fill="#ff7179">NIVARAN AI   /   CASE REVIEW</text><path d="M73 84H480" stroke="#ff7179" stroke-width="3"/><circle cx="73" cy="84" r="10" fill="#0b101a" stroke="#ff7179" stroke-width="4"/><text text-anchor="middle" x="73" y="123" font-size="21">Citizen</text>
+<circle cx="276" cy="84" r="10" fill="#0b101a" stroke="#ff7179" stroke-width="4"/><text text-anchor="middle" x="276" y="123" font-size="21">Officer</text>
+<circle cx="480" cy="84" r="10" fill="#0b101a" stroke="#ff7179" stroke-width="4"/><text text-anchor="middle" x="480" y="123" font-size="21">Review</text>
+<circle cy="84" cx="73" r="6" fill="white"><animate attributeName="cx" values="73;73;276;276;480;480;73" keyTimes="0;.15;.33;.5;.68;.9;1" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.1;.8;.9;1" dur="8s" repeatCount="indefinite"/></circle>
+<text x="24" y="186" font-size="21" fill="#96e5cf">FAIRHOLD   /   MILESTONE</text><path d="M73 232H480" stroke="#96e5cf" stroke-width="3"/><circle cx="73" cy="232" r="10" fill="#0b101a" stroke="#96e5cf" stroke-width="4"/><text text-anchor="middle" x="73" y="271" font-size="21">Proof</text>
+<circle cx="276" cy="232" r="10" fill="#0b101a" stroke="#96e5cf" stroke-width="4"/><text text-anchor="middle" x="276" y="271" font-size="21">Buyer</text>
+<circle cx="480" cy="232" r="10" fill="#0b101a" stroke="#96e5cf" stroke-width="4"/><text text-anchor="middle" x="480" y="271" font-size="21">Approval</text>
+<circle cy="232" cx="73" r="6" fill="white"><animate attributeName="cx" values="73;73;276;276;480;480;73" keyTimes="0;.15;.33;.5;.68;.9;1" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.1;.8;.9;1" dur="10s" repeatCount="indefinite"/></circle><path d="M24 148H536" stroke="#304359"/>
+</g></svg>

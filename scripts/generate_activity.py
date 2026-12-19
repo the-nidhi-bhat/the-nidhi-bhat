@@ -12,7 +12,7 @@ from typing import Iterable, List, Mapping, Optional
 
 GRAPHQL_URL = "https://api.github.com/graphql"
 GRAPHQL_QUERY = """
-query ContributionCalendar($login: String!, $from: DateTime!, $to: DateTime!) {
+query ContributionCalendar($login: String!, $from: DateTime, $to: DateTime) {
   user(login: $login) {
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
@@ -44,7 +44,7 @@ def color_for_count(count: int) -> str:
     return COLORS[4]
 
 
-def fetch_contributions(token: str, login: str, from_date: str, to_date: str) -> Mapping[str, object]:
+def fetch_contributions(token: str, login: str, from_date: Optional[str], to_date: Optional[str]) -> Mapping[str, object]:
     if not token:
         raise RuntimeError("A GitHub token is required")
 
@@ -52,8 +52,8 @@ def fetch_contributions(token: str, login: str, from_date: str, to_date: str) ->
         "query": GRAPHQL_QUERY,
         "variables": {
             "login": login,
-            "from": f"{from_date}T00:00:00Z",
-            "to": f"{to_date}T23:59:59Z",
+            "from": f"{from_date}T00:00:00Z" if from_date else None,
+            "to": f"{to_date}T23:59:59Z" if to_date else None,
         },
     }).encode("utf-8")
     request = urllib.request.Request(
@@ -124,15 +124,15 @@ def generate_svg(calendar: Mapping[str, object], last_updated: str) -> str:
     width = max(960, left + len(weeks) * step_x + 18)
 
     lines = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 215" role="img"',
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 255" role="img"',
         '     aria-labelledby="title desc">',
         '  <title id="title">GitHub contribution calendar</title>',
         f'  <desc id="desc">{total} contributions from {html.escape(start_date.isoformat())} to {html.escape(end_date.isoformat())}. Automatically updated daily.</desc>',
-        '  <rect width="100%" height="215" fill="#0c1019" rx="12"/>',
-        '  <g font-family="monospace" font-size="14" fill="#c3cbd7">',
-        f'    <text x="22" y="30" fill="#faf4ef" font-size="18">{total} contributions</text>',
+        '  <rect width="100%" height="255" fill="#0c1019" rx="12"/>',
+        '  <g font-family="monospace" font-size="18" fill="#c3cbd7">',
+        f'    <text x="22" y="30" fill="#faf4ef" font-size="25">{total} contributions</text>',
         f'    <text x="{width - 23}" y="30" text-anchor="end">{html.escape(start_date.strftime("%d %b %Y"))} – {html.escape(end_date.strftime("%d %b %Y"))}</text>',
-        f'    <text x="22" y="204" font-size="11">Updated {html.escape(last_updated)}</text>',
+        f'    <text x="22" y="239" font-size="16">Updated {html.escape(last_updated)}</text>',
     ]
 
     seen_months = set()
@@ -157,22 +157,30 @@ def generate_svg(calendar: Mapping[str, object], last_updated: str) -> str:
             month_key = (day_date.year, day_date.month)
             if day_date.day == 1 and month_key not in seen_months:
                 lines.append(
-                    f'    <text x="{left + week_index * step_x}" y="59">{html.escape(day_date.strftime("%b"))}</text>'
+                    f'    <text x="{left + week_index * step_x}" y="59" font-size="14">{html.escape(day_date.strftime("%b"))}</text>'
                 )
                 seen_months.add(month_key)
 
     lines.extend([
         '  </g>',
         '  <g aria-label="Animated crimson spider" opacity="0.95">',
-        f'    <g transform="translate({left} 193)">',
+        f'    <path d="M220 228H{width-24}" stroke="#38445a"/>',
+        '    <g transform="translate(255 226)">',
         '      <animateTransform attributeName="transform" type="translate"',
-        f'        values="{left} 193; {left + len(weeks) * step_x - 24} 193"',
-        '        dur="24s" calcMode="spline" keyTimes="0;1"',
-        '        keySplines=".42 0 .58 1" repeatCount="indefinite"/>',
-        '      <ellipse cx="0" cy="2" rx="5" ry="7" fill="#ff6268"/>',
-        '      <ellipse cx="0" cy="-8" rx="4" ry="4" fill="#ff6268"/>',
-        '      <path d="M-4-5 L-14-13 M-5 0 L-17 1 M-5 5 L-14 13 M4-5 L14-13 M5 0 L17 1 M5 5 L14 13"',
-        '            fill="none" stroke="#ff6268" stroke-width="1.8" stroke-linecap="round"/>',
+        f'        values="255 226;{width-60} 226;255 226" dur="28s" keyTimes="0;.5;1"',
+        '        calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>',
+        '      <g fill="none" stroke="#ff8186" stroke-width="2.4" stroke-linecap="round">',
+        '        <path d="M-4-5L-15-10L-19-17 M-6 2L-19 6L-22 14 M5-1L18-6L24-2 M5 6L13 11L15 18">',
+        '          <animateTransform attributeName="transform" type="rotate" values="-7;7;-7" dur=".55s" repeatCount="indefinite"/>',
+        '        </path>',
+        '        <path d="M4-5L15-10L19-17 M6 2L19 6L22 14 M-5-1L-18-6L-24-2 M-5 6L-13 11L-15 18">',
+        '          <animateTransform attributeName="transform" type="rotate" values="7;-7;7" dur=".55s" repeatCount="indefinite"/>',
+        '        </path>',
+        '      </g>',
+        '      <ellipse cy="4" rx="8" ry="10" fill="#ed334f"/>',
+        '      <circle cy="-7" r="6" fill="#ff6268"/>',
+        '      <path d="M-4-9L-1-8V-6L-4-7 M4-9L1-8V-6L4-7" fill="white"/>',
+        '      <path d="M-4 1L4 9H-4L4 1Z" fill="#43122a"/>',
         '    </g>',
         '  </g>',
         '</svg>',
@@ -188,6 +196,14 @@ def validate_calendar(calendar: Mapping[str, object]) -> None:
     dates = [date.fromisoformat(str(day["date"])) for day in days]
     if len(dates) != len(set(dates)):
         raise RuntimeError("Contribution calendar contains duplicate dates")
+    if any((b - a).days != 1 for a, b in zip(dates, dates[1:])):
+        raise RuntimeError("Dates must be consecutive")
+    for index, week in enumerate(calendar["weeks"]):
+        entries = week["contributionDays"]
+        if not entries or (index and date.fromisoformat(entries[0]["date"]).weekday() != 6) or len(entries) > 7:
+            raise RuntimeError("Invalid Sunday week boundary")
+    if any(type(d["contributionCount"]) is not int or d["contributionCount"] < 0 for d in days):
+        raise RuntimeError("Invalid daily count")
     if not isinstance(calendar.get("totalContributions"), int):
         raise RuntimeError("Contribution total is not an integer")
     if sum(int(day["contributionCount"]) for day in days) != calendar["totalContributions"]:
@@ -209,14 +225,7 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     today = datetime.now(timezone.utc).date()
-    to_date = args.to_date or today.isoformat()
-    if args.from_date:
-        from_date = args.from_date
-    else:
-        try:
-            from_date = today.replace(year=today.year - 1).isoformat()
-        except ValueError:
-            from_date = today.replace(year=today.year - 1, month=2, day=28).isoformat()
+    from_date, to_date = args.from_date, args.to_date
     last_updated = args.last_updated or today.isoformat()
 
     try:

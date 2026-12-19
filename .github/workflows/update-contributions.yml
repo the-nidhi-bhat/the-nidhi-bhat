@@ -1,19 +1,36 @@
 name: Update GitHub contribution calendar
 
 on:
+  pull_request:
+    branches: [main]
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: update-contributions
+  group: update-contributions-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests
+
   update:
+    needs: validate
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -50,4 +67,4 @@ jobs:
           git diff --cached --check
           git diff --cached --stat
           git commit -m "Update GitHub contribution calendar"
-          git push origin HEAD
+          git push origin "HEAD:$GITHUB_REF"
