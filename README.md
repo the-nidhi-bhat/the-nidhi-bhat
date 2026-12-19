@@ -17,55 +17,50 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 
 ## Selected work
 
-### 01　Earth Pulse
-
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>01 Earth Pulse</strong><br/>
 <img src="assets/night-line/art0.gif" width="100%" alt="A rotating globe of crimson coastline dots with pulsing observation markers and an illustrative trend line."/>
-
-**Why is one place getting wetter while its neighbor dries out?** Earth Pulse compares local trends across four decades of rainfall, temperature and vegetation. Its offline demo labels simulated data.
-
-I contributed the [responsive landing page](https://github.com/cyberhatc/earth-pulse/pull/1) and [graphite visual system](https://github.com/cyberhatc/earth-pulse/pull/2) to the team project.
-
-[Explore Earth Pulse](https://earth-pulse-kkud.vercel.app/) · [Source](https://github.com/cyberhatc/earth-pulse)
-
-### 02　Mindful Haven
-
+<p>Compare 40 years of climate trends. The offline demo uses simulated data.</p>
+<a href="https://earth-pulse-kkud.vercel.app/">Demo</a> · <a href="https://github.com/cyberhatc/earth-pulse">Source</a> · <a href="https://github.com/cyberhatc/earth-pulse/pull/1">Landing PR</a> · <a href="https://github.com/cyberhatc/earth-pulse/pull/2">Design PR</a>
+</td>
+<td width="50%" valign="top">
+<strong>02 Mindful Haven</strong><br/>
 <img src="assets/night-line/art1.gif" width="100%" alt="Blue waves expand and contract to guide a breathing exercise"/>
-
-**Take a breath before writing a word.** Start with a breathing exercise, record a mood or open a private journal. Guest mode uses fictional entries so you can try the dashboard without sharing a personal story.
-
-[Try Mindful Haven](https://mind-haven-rouge.vercel.app/) · [Source](https://github.com/the-nidhi-bhat/Mind-Haven) · [Screenshots](https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots)
-
-### 03　NIVARAN AI
-
+<p>Guided breathing, mood tracking and private journaling with fictional guest data.</p>
+<a href="https://mind-haven-rouge.vercel.app/">Demo</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven">Source</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots">Screenshots</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>03 NIVARAN AI</strong><br/>
 <img src="assets/night-line/art2.gif" width="100%" alt="A citizen reports a problem. AI triage routes it to an officer, then the citizen verifies the repair."/>
-
-Citizens can challenge a repair and follow the evidence through a multilingual review.
-
+<p>Report a repair, review evidence and challenge the result in multiple languages.</p>
 <a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a>
-
-### 04　LegalX
-
+</td>
+<td width="50%" valign="top">
+<strong>04 LegalX</strong><br/>
 <img src="assets/night-line/art3.gif" width="100%" alt="Two documents scan line by line until the highlighted terms match."/>
-
-The Python engine checks contract terms against executable parameters. Approvals belong to a specific version.
-
+<p>Compare contract terms with code and approve a specific version.</p>
 <a href="https://lexora-legalx.vercel.app">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source</a>
-
-### 05　FairHold
-
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>05 FairHold</strong><br/>
 <img src="assets/night-line/art4.gif" width="100%" alt="A locked milestone moves through verification to simulated release."/>
-
-A seller submits proof and a buyer reviews it. The guided demo simulates payments.
-
+<p>Review milestone evidence before releasing a simulated payment.</p>
 <a href="https://fairhold-beta.vercel.app/demo">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a>
-
-### 06　RSA Cryptography
-
+</td>
+<td width="50%" valign="top">
+<strong>06 RSA Cryptography</strong><br/>
 <img src="assets/night-line/art5.gif" width="100%" alt="A toy RSA example maps 7 to 13 with a public key and back to 7 with a private key, modulo 33."/>
-
-A university exhibition that lets visitors follow key generation, encryption and decryption.
-
+<p>Explore key generation, encryption and decryption in a university exhibit.</p>
 <a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source</a>
+</td>
+</tr>
+</table>
 
 ## Behind the builds
 

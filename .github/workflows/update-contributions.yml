@@ -1,10 +1,13 @@
 name: Update GitHub contribution calendar
 
 on:
+  push:
+    branches: [main, feature/profile-production-upgrade]
+    paths-ignore: [assets/night-line/activity.svg]
   pull_request:
     branches: [main]
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:

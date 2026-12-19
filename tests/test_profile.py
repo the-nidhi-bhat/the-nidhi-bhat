@@ -18,6 +18,8 @@ class ProfileTests(unittest.TestCase):
 
     def test_project_gallery(self):
         section = README.split("## Selected work\n")[1].split("\n## Behind the builds")[0]
+        rows = re.findall(r"<tr>(.*?)</tr>", section, re.S)
+        self.assertEqual([row.count("<td ") for row in rows], [2, 2, 2])
         images = re.findall(r'src="([^"]+)"', section)
         self.assertEqual(images, [f"assets/night-line/art{i}.gif" for i in range(6)])
         self.assertNotIn("![", section)
