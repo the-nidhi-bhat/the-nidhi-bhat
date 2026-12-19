@@ -9,9 +9,9 @@
   <a href="https://github.com/the-nidhi-bhat?tab=followers"><img src="assets/night-line/link-followers.svg" alt="Followers"/></a>
 </p>
 
-I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build full-stack apps around questions of trust. Where did this forecast come from? Who can close a civic complaint? What stays on your device?
+I’m **Nidhi**, a full-stack developer studying Computer Science and Business Systems at **VTU Belagavi**. I build with TypeScript, React and Python. [**Résumé**](https://nidhi-portfolio-rosy.vercel.app/Nidhi_Resume.pdf)
 
-I work on AI tools for reviewing evidence and use animation to make changes in data easier to follow. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
+Our Earth Pulse team was a **Local Galactic Winner at NASA Space Apps 2026**. My RSA exhibit took **third prize** on National Mathematics Day. I co-organize **GDG on Campus** at VTU.
 
 [01 Work](#selected-work) · [02 Tools](#technologies-i-use) · [03 Milestones](#milestones) · [04 Workspace](#inside-my-workspace) · [05 Activity](#github-activity)
 
@@ -24,13 +24,13 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 <td width="50%" valign="top">
 <strong>01 Earth Pulse</strong><br/>
 <img src="assets/night-line/art0.gif" width="100%" alt="A rotating globe of crimson coastline dots with pulsing observation markers and an illustrative trend line."/>
-<p>Compare 40 years of climate trends. The offline demo uses simulated data.</p>
-<a href="https://earth-pulse-kkud.vercel.app/">Demo</a> · <a href="https://github.com/cyberhatc/earth-pulse">Source</a> · <a href="https://github.com/cyberhatc/earth-pulse/pull/1">Landing PR</a> · <a href="https://github.com/cyberhatc/earth-pulse/pull/2">Design PR</a>
+<p>Redesigned the climate explorer’s landing page for mobile.</p>
+<a href="https://earth-pulse-kkud.vercel.app/">Demo</a> · <a href="https://github.com/cyberhatc/earth-pulse">Source</a> · <a href="https://github.com/cyberhatc/earth-pulse/pull/1">PR #1</a> · <a href="https://github.com/cyberhatc/earth-pulse/pull/2">PR #2</a>
 </td>
 <td width="50%" valign="top">
 <strong>02 Mindful Haven</strong><br/>
 <img src="assets/night-line/art1.gif" width="100%" alt="Blue waves expand and contract to guide a breathing exercise"/>
-<p>Guided breathing, mood tracking and private journaling with fictional guest data.</p>
+<p>Wrote <a href="https://github.com/the-nidhi-bhat/Mind-Haven/commit/b0825a7de71e856961a9669214146b98491191bc">Playwright tests</a> for controls across 34 Next.js pages.</p>
 <a href="https://mind-haven-rouge.vercel.app/">Demo</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven">Source</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots">Screenshots</a>
 </td>
 </tr>
@@ -38,28 +38,28 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 <td width="50%" valign="top">
 <strong>03 NIVARAN AI</strong><br/>
 <img src="assets/night-line/art2.gif" width="100%" alt="A citizen reports a problem. AI triage routes it to an officer, then the citizen verifies the repair."/>
-<p>Report a repair, review evidence and challenge the result in multiple languages.</p>
-<a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a> · <a href="assets/night-line/nivaran-architecture.svg">Architecture</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md">Roles</a>
+<p>Added <a href="https://github.com/the-nidhi-bhat/nivaran-ai/commit/42adb48f2b79d4059b479568aec8b5874b0459a8">FastAPI access checks</a> for sensitive incident records.</p>
+<a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Demo guide</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a> · <a href="assets/night-line/nivaran-architecture.svg">Architecture</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md">Roles</a>
 </td>
 <td width="50%" valign="top">
 <strong>04 LegalX</strong><br/>
 <img src="assets/night-line/art3.gif" width="100%" alt="Two documents scan line by line until the highlighted terms match."/>
-<p>Compare contract terms with code and approve a specific version.</p>
-<a href="https://lexora-legalx.vercel.app">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source</a>
+<p>Fixed <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX/commit/f4dbfc216f261695c75f964f3466fc772070119c">stale results</a> showing as valid after contract edits.</p>
+<a href="https://lexora-legalx.vercel.app">Demo</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <strong>05 FairHold</strong><br/>
 <img src="assets/night-line/art4.gif" width="100%" alt="A locked milestone moves through verification to simulated release."/>
-<p>Review milestone evidence before releasing a simulated payment.</p>
-<a href="https://fairhold-beta.vercel.app/demo">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a> · <a href="https://www.youtube.com/watch?v=DvCpRhXJ6VQ">Video</a>
+<p>Added <a href="https://github.com/the-nidhi-bhat/fairhold/commit/d234272fb2c9e3a561a5ca341758d3b16899fad9">idempotency</a> to prevent duplicate PayPal captures.</p>
+<a href="https://fairhold-beta.vercel.app/demo">Simulation</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a> · <a href="https://www.youtube.com/watch?v=DvCpRhXJ6VQ">Video</a>
 </td>
 <td width="50%" valign="top">
 <strong>06 RSA Cryptography</strong><br/>
 <img src="assets/night-line/art5.gif" width="100%" alt="A toy RSA example maps 7 to 13 with a public key and back to 7 with a private key, modulo 33."/>
-<p>Explore key generation, encryption and decryption in a university exhibit.</p>
-<a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source</a>
+<p>Built a JavaScript demo of RSA key generation and encryption.</p>
+<a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Demo</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source</a>
 </td>
 </tr>
 </table>
