@@ -1,168 +1,116 @@
- # `ABOUT ME  `
+<img width="100%" src="assets/night-line/hero.gif" alt="Nidhi · Software, applied AI and design · A train crosses the Tokyo skyline"/>
 
-<p align="center">
-    <img src="assets/header.svg" alt="Nidhi, software developer and AI web builder" width="100%" />
-</p>
+<p align="center"><a href="https://nidhi-portfolio-rosy.vercel.app/"><b>Portfolio ↗</b></a>　 · 　<a href="https://www.linkedin.com/in/the-nidhi-bhat/">LinkedIn ↗</a>　 · 　<a href="mailto:the.nidhi.bhat@gmail.com">Email ↗</a>　 · 　<a href="https://github.com/the-nidhi-bhat?tab=repositories">Repositories ↗</a></p>
 
-<p align="center">
-    <a href="https://github.com/the-nidhi-bhat"><img src="https://img.shields.io/badge/GitHub-07111f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/the-nidhi-bhat/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://nidhi-portfolio-rosy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0e7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="mailto:the.nidhi.bhat@gmail.com"><img src="https://img.shields.io/badge/Email-dc2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build web apps that help people understand data, review evidence and make decisions. I also like making things move. Watch the billboard as the train passes.
 
-<p align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=building+thoughtful+software+with+real+purpose;turning+complex+problems+into+clear+experiences;learning%2C+building%2C+and+shipping+with+intent" alt="Professional developer introduction" />
-</p>
+## Selected work
 
-## `NIDHI.EXE`
-
-```text
-┌──────────────────────────────────────────────────────────┐
-│  NIDHI.EXE                                               │
-│                                                          │
-│  STATUS      ● ONLINE                                    │
-│  ROLE        CSBS STUDENT / BUILDER                      │
-│  FOCUS       AI + WEB + HUMAN-CENTERED DESIGN            │
-│  BUILDING    PROJECTS THAT SOLVE REAL PROBLEMS           │
-│  APPROACH    LEARN → BUILD → BREAK → IMPROVE             │
-│  MODE        ALWAYS CURIOUS                              │
-└──────────────────────────────────────────────────────────┘
-```
-
-## `About Me`
-
-I like taking messy problems, finding the signal inside them, and turning that signal into something people can actually use.
-
-**Currently:** building, learning, experimenting, and exploring where intelligent systems meet thoughtful interfaces.
-
----
-
-## `Featured Works`
-
-These are learning projects and experiments. Their tools reflect what I am exploring, not expert-level experience.
+<img src="assets/night-line/terminal.svg" width="100%" alt="Selected projects in my terminal"/>
 
 <table>
-    <tr>
-        <td width="50%" valign="top">
-            <h3><a href="https://github.com/the-nidhi-bhat/mplads-sentinel">MPLADS Sentinel</a></h3>
-            <p>An experiment with explainable AI and data-driven audit signals for public-development projects.</p>
-        </td>
-        <td width="50%" valign="top">
-            <h3><a href="https://github.com/the-nidhi-bhat/Mind-Haven">Mindful Haven</a></h3>
-            <p>A digital wellbeing concept focused on a calmer and more approachable user experience.</p>
-        </td>
-    </tr>
-    <tr>
-        <td width="50%" valign="top">
-            <h3><a href="https://github.com/the-nidhi-bhat/SKY-PREDICT-JARVIS">Sky Predict</a></h3>
-            <p>A weather-focused experiment with prediction, useful data, and interactive experiences.</p>
-        </td>
-        <td width="50%" valign="top">
-            <h3><a href="https://github.com/the-nidhi-bhat/agrin-crop-advisor">AgriN</a></h3>
-            <p>An AI crop-health companion that turns leaf photos into plain-language advice — in English and Kannada.</p>
-        </td>
-    </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/night-line/art0.gif" width="100%" alt="Earth Pulse"/>
+<h3>Earth Pulse</h3>
+<p>Explore changes in Earth systems on an interactive map. Our team built this for the NASA Space Apps Challenge.</p>
+<p><sub>Geospatial data · Interactive maps · Visual analytics</sub></p>
+<p><b><a href="#milestones">Team &amp; recognition ↓</a></b></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/night-line/art1.gif" width="100%" alt="Mindful Haven"/>
+<h3>Mindful Haven</h3>
+<p>Try a guided breathing exercise, keep a journal or start a focus timer. Guest mode uses fictional data.</p>
+<p><sub>Next.js · React · TypeScript · Tailwind</sub></p>
+<p><b><a href="https://mind-haven-rouge.vercel.app/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven">Source code ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots">Screenshots ↗</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/night-line/art2.gif" width="100%" alt="NIVARAN AI"/>
+<h3>NIVARAN AI</h3>
+<p>Citizens can review repair evidence and challenge a closure without filing a new complaint. Our multilingual prototype uses synthetic records.</p>
+<p><sub>Next.js · FastAPI · Policy-governed AI</sub></p>
+<p><b><a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough ↗</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source code ↗</a></b></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/night-line/art3.gif" width="100%" alt="LEGALX"/>
+<h3>LEGALX</h3>
+<p>Compare signed terms with the parameters a program would execute. The prototype flags mismatches and leaves legal judgment to people.</p>
+<p><sub>Contract IR · Validation · Python</sub></p>
+<p><b><a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX/blob/main/docs/DEMO_GUIDE.md">Demo guide ↗</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source code ↗</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/night-line/art4.gif" width="100%" alt="FairHold"/>
+<h3>FairHold</h3>
+<p>Follow a milestone from a seller’s proof of work to a buyer’s approval. Payments in the guided demo are simulated.</p>
+<p><sub>Next.js · TypeScript · PostgreSQL</sub></p>
+<p><b><a href="https://fairhold-beta.vercel.app/demo">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source code ↗</a> · <a href="https://www.youtube.com/watch?v=DvCpRhXJ6VQ">Film ↗</a></b></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/night-line/art5.gif" width="100%" alt="RSA Cryptography"/>
+<h3>RSA Cryptography</h3>
+<p>Explore the mathematics behind public-key encryption through an interactive university exhibition project.</p>
+<p><sub>JavaScript · Cryptography · Number theory</sub></p>
+<p><b><a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source code ↗</a></b></p>
+</td>
+</tr>
 </table>
 
----
+## Behind the builds
 
-## `Tech Stack`
+<details>
+<summary><strong>NIVARAN AI · What happens if the repair fails?</strong></summary>
 
-### `Learning / Familiar With`
+An officer can submit evidence, but the person who reported the problem still gets to check the repair. A dispute stays on the original case. Regional administrators can review the dispute, and an auditor can trace how the case changed.
 
-<p>
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,figma,git,github,vscode,vercel,supabase,firebase,gcp,aws" alt="Python, C, C++, HTML, CSS, Figma, Git, GitHub, VS Code, Vercel, Supabase, Firebase, Google Cloud, AWS" />
-    <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white" alt="SQL" />
-    <img src="https://img.shields.io/badge/Lovable-FF5A5F?style=for-the-badge&logoColor=white" alt="Lovable" />
-</p>
+[Follow one grievance through all four roles](https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md)
+</details>
 
-### `Currently Exploring`
+<details>
+<summary><strong>FairHold · Who decides when a milestone is complete?</strong></summary>
 
-<p>
-    <img src="https://skillicons.dev/icons?i=javascript,react,nextjs,ts,tailwind,nodejs,fastapi,postgres,mongodb,pytorch" alt="JavaScript, React, Next.js, TypeScript, Tailwind CSS, Node.js, FastAPI, PostgreSQL, MongoDB, PyTorch" />
-</p>
+The seller submits evidence for an agreed milestone. The buyer reviews that evidence before approving the next step. The guided demo lets you follow both sides of that decision.
 
-> I am actively learning and experimenting with the tools above, so I do not present them as expert skills.
+[Watch the three-minute product walkthrough](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
+</details>
 
-<p align="center">
-    <img src="assets/me.gif" width="100%" alt="Nebula animation" />
-</p>
+<details>
+<summary><strong>Mindful Haven · How can someone try the app privately?</strong></summary>
 
-<p align="center">
-    <img src="assets/nidih-loop.svg" width="100%" alt="Terminal animation" />
-</p>
+Guest mode lets visitors explore activities with fictional information. Journal entries and focus tools use browser storage, so visitors can try the main flows without creating an account.
 
----
+[Explore the demo guide](https://github.com/the-nidhi-bhat/Mind-Haven/blob/main/docs/DEMO_GUIDE.md)
+</details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2" alt="Section divider" />
+## Milestones
 
-## 📊 `GitHub Stats`
+- **NASA Space Apps · Local Galactic Winner** — Earth Pulse with Team DOOMS-SQUAD.
+- **National Mathematics Day · Third prize** — [RSA Cryptography](https://github.com/the-nidhi-bhat/cryptography-rsa) at the university model exhibition.
+- **GDG on Campus · Co-organizer, VTU Belagavi** — I help run Wednesday Build Hour, coordinate campus ambassadors and organize hands-on workshops.
 
-<p align="center">
-    <img src="https://github-stats-extended.vercel.app/api?username=the-nidhi-bhat&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" width="49%" alt="Nidhi's GitHub Stats" />
-    <img src="https://streak-stats.demolab.com?user=the-nidhi-bhat&hide_border=true&theme=github-dark&v=3" width="49%" alt="Nidhi's GitHub Streak" />
-</p>
+## Tech stack
 
-<p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=the-nidhi-bhat&theme=github_dark" width="95%" alt="Nidhi's GitHub Profile Details" />
-</p>
+| Area | Tools I use and explore |
+| :--- | :--- |
+| Languages | Python · C · C++ · JavaScript · TypeScript · SQL |
+| Interfaces | HTML · CSS · React · Next.js · Tailwind CSS · Vite |
+| Backend & data | FastAPI · Node.js · PostgreSQL · Firebase · Supabase |
+| AI & cloud | Gemini · PyTorch · Google Cloud · AWS |
+| Design & delivery | Figma · Git · GitHub · VS Code · Vercel |
 
-<p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=the-nidhi-bhat&theme=github_dark" width="32%" alt="Repositories per language" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=the-nidhi-bhat&theme=github_dark" width="32%" alt="Most committed language" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=the-nidhi-bhat&theme=github_dark" width="32%" alt="GitHub statistics" />
-</p>
+## Inside my workspace
 
----
+<img width="100%" src="assets/night-line/desk.gif" alt="Animated desktop with a perspective tunnel, color-changing infinity loop, falling characters and signal graphs"/>
 
-## 🐍 `Contribution Snake`
+## GitHub activity
 
-<p align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/the-nidhi-bhat/the-nidhi-bhat/output/github-contribution-grid-snake-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/the-nidhi-bhat/the-nidhi-bhat/output/github-contribution-grid-snake.svg" />
-        <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/the-nidhi-bhat/the-nidhi-bhat/output/github-contribution-grid-snake.svg" />
-    </picture>
-</p>
+<a href="https://github.com/the-nidhi-bhat#js-contribution-activity"><img width="100%" src="assets/night-line/activity.svg" alt="1,492 GitHub contributions in the year shown on 19 December 2026, with a small animated spider"/></a>
+
+[Current activity ↗](https://github.com/the-nidhi-bhat#js-contribution-activity) · [Pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3Athe-nidhi-bhat+sort%3Aupdated-desc)
 
 ---
 
-## 📚 `Learning Log`
-
-```text
-HTML / CSS      █████░░░░░░░
-PYTHON          █████░░░░░░░
-C / C++         ████░░░░░░░░
-SQL             ████░░░░░░░░
-GIT / GITHUB    ████░░░░░░░░
-UI / UX         ███░░░░░░░░░
-WEB STACKS       ██░░░░░░░░░░
-```
-
-**Current mindset:**
-
-`learn → build → break → debug → ship → repeat`
-
----
-
-```text
-ACCESS GRANTED.
-
-You scrolled further than most people.
-
-There are two kinds of developers:
-
-1. Those who wait until they know everything.
-2. Those who build while learning.
-
-I'm  trying  to  be  #2.
-
-Now go build something. 🚀
-```
-
----
-
-<p align="center">
-    <i>keep building.   keep learning.</i>
-</p>
+<p align="center"><strong>Keep building.</strong>　<a href="https://nidhi-portfolio-rosy.vercel.app/">Visit my portfolio ↗</a></p>
