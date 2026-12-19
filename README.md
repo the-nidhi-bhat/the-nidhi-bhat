@@ -1,17 +1,19 @@
 <img width="100%" src="assets/night-line/hero.gif" alt="Nidhi · Somewhere between code and curiosity. · a moving train crosses a Tokyo night skyline"/>
 
 <p align="center">
-  <a href="https://nidhi-portfolio-rosy.vercel.app/"><b>Portfolio</b></a>
-  · <a href="https://www.linkedin.com/in/the-nidhi-bhat/">LinkedIn</a>
-  · <a href="mailto:the.nidhi.bhat@gmail.com">Email</a>
-  · <a href="https://github.com/the-nidhi-bhat?tab=repositories">Repositories</a>
+  <a href="https://nidhi-portfolio-rosy.vercel.app/"><img src="assets/night-line/link-portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/the-nidhi-bhat/"><img src="assets/night-line/link-linkedin.svg" alt="LinkedIn"/></a>
+  <a href="mailto:the.nidhi.bhat@gmail.com"><img src="assets/night-line/link-email.svg" alt="Email"/></a>
+  <a href="https://github.com/the-nidhi-bhat?tab=repositories"><img src="assets/night-line/link-repos.svg" alt="Public repositories"/></a>
+  <a href="https://github.com/the-nidhi-bhat?tab=repositories&amp;sort=stargazers"><img src="assets/night-line/link-stars.svg" alt="Stars earned · repositories sorted by stars"/></a>
+  <a href="https://github.com/the-nidhi-bhat?tab=followers"><img src="assets/night-line/link-followers.svg" alt="Followers"/></a>
 </p>
 
 I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build full-stack apps around questions of trust. Where did this forecast come from? Who can close a civic complaint? What stays on your device?
 
 I work on AI tools for reviewing evidence and use animation to make changes in data easier to follow. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
 
-[01 Work](#selected-work) · [02 Stats](#github-stats) · [03 Tools](#technologies-i-use) · [04 Milestones](#milestones) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
+[01 Work](#selected-work) · [02 Tools](#technologies-i-use) · [03 Milestones](#milestones) · [04 Workspace](#inside-my-workspace) · [05 Activity](#github-activity)
 
 <a href="https://github.com/the-nidhi-bhat?tab=repositories"><img src="assets/night-line/terminal.svg" width="100%" alt="Browse Nidhi’s repositories on GitHub"/></a>
 
@@ -61,10 +63,6 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 </td>
 </tr>
 </table>
-
-## GitHub stats
-
-<a href="https://github.com/the-nidhi-bhat?tab=repositories"><img width="100%" src="assets/night-line/stats.svg" alt="Public repositories, stars earned on original repositories and GitHub followers"/></a>
 
 ## Technologies I Use
 

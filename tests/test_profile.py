@@ -17,7 +17,7 @@ class ProfileTests(unittest.TestCase):
             self.assertIn(path.name, README)
 
     def test_project_gallery(self):
-        section = README.split("## Selected work\n")[1].split("\n## GitHub stats")[0]
+        section = README.split("## Selected work\n")[1].split("\n## Technologies I Use")[0]
         rows = re.findall(r"<tr>(.*?)</tr>", section, re.S)
         self.assertEqual([row.count("<td ") for row in rows], [2, 2, 2])
         images = re.findall(r'src="([^"]+)"', section)
@@ -32,7 +32,7 @@ class ProfileTests(unittest.TestCase):
     def test_station_links(self):
         headings = [s.lower().replace(" ", "-") for s in re.findall(r"^## (.+)$", README, re.M)]
         stops = re.findall(r"\]\(#([^)]+)\)", README)
-        self.assertEqual(len(stops), 6)
+        self.assertEqual(len(stops), 5)
         for stop in stops:
             self.assertIn(stop, headings)
 

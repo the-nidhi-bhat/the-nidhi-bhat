@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="34" role="img">
+<title>22 stars</title>
+<rect width="100%" height="100%" rx="7" fill="#101621"/>
+<path transform="translate(9 8)" d="M9 1L11 6L17 7L13 11L14 17L9 14L4 17L5 11L1 7L7 6Z" stroke="#ff818b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="33" y="22" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#e4eaf4">22 stars</text>
+</svg>
