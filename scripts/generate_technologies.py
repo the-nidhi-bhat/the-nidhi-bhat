@@ -70,25 +70,25 @@ def icon_path(icon_dir: Path, slug: str):
 
 def generate_svg(icon_dir: Path) -> str:
     lines = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1024" role="img"',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1024" role="img"',
         '     aria-labelledby="title desc">',
         '<title id="title">Technologies I use</title>',
         '<desc id="desc">Verified technologies across ten categories: languages, frontend, motion, 3D, backend, data and authentication, AI, UI components, quality and developer delivery.</desc>',
-        '<rect width="960" height="1024" rx="18" fill="#0B0E14"/>',
-        '<rect x="18" y="18" width="924" height="988" rx="12" fill="none" stroke="#E0231C" stroke-opacity=".28"/>',
-        '<text x="44" y="58" fill="#F5F1EA" font-family="monospace" font-size="24" font-weight="700">TECHNOLOGIES I USE</text>',
-        '<rect x="44" y="72" width="72" height="3" rx="2" fill="#E0231C"/>',
-        '<text x="916" y="58" text-anchor="end" fill="#86D9BC" font-family="monospace" font-size="11">VERIFIED / IMPLEMENTED</text>',
+        '<rect width="600" height="1024" rx="18" fill="#0B0E14"/>',
+        '<rect x="10" y="18" width="580" height="988" rx="12" fill="none" stroke="#E0231C" stroke-opacity=".28"/>',
+        '<text x="25" y="58" fill="#F5F1EA" font-family="monospace" font-size="22" font-weight="700">TECHNOLOGIES I USE</text>',
+        '<rect x="25" y="72" width="72" height="3" rx="2" fill="#E0231C"/>',
+        '<text x="575" y="58" text-anchor="end" fill="#86D9BC" font-family="monospace" font-size="9">VERIFIED / IMPLEMENTED</text>',
     ]
 
     for index, (number, heading, items) in enumerate(CATEGORIES):
         col = index % 2
         row = index // 2
-        x0 = 44 + col * 448
+        x0 = 25 + col * 280
         y0 = 112 + row * 178
-        panel_w = 424
+        panel_w = 270
         lines.append(f'<rect x="{x0}" y="{y0}" width="{panel_w}" height="152" rx="10" fill="#141922" stroke="#8CB9E8" stroke-opacity=".16"/>')
-        lines.append(f'<text x="{x0 + 212}" y="{y0 + 30}" text-anchor="middle" fill="#FF6268" font-family="monospace" font-size="12" font-weight="700">{number} — {html.escape(heading.upper())}</text>')
+        lines.append(f'<text x="{x0 + 135}" y="{y0 + 30}" text-anchor="middle" fill="#FF6268" font-family="monospace" font-size="13" font-weight="700">{number} — {html.escape(heading.upper())}</text>')
 
         icon_step = panel_w / (len(items) + 1)
         for item_index, (slug, label) in enumerate(items, start=1):
@@ -105,13 +105,13 @@ def generate_svg(icon_dir: Path) -> str:
                 lines.append(f'<rect x="{cx - 15:.1f}" y="{cy - 15:.1f}" width="30" height="30" rx="6" fill="#202A38" stroke="#C3CBD7" stroke-opacity=".55"/>')
                 lines.append(f'<text x="{cx:.1f}" y="{cy + 5:.1f}" text-anchor="middle" fill="{color}" font-family="monospace" font-size="8" font-weight="700">{html.escape(mark)}</text>')
 
-            font_size = 9 if len(label) > 12 else 10
+            font_size = 12 if len(label) > 12 else 13
             lines.append(
                 f'<text x="{cx:.1f}" y="{y0 + 132}" text-anchor="middle" fill="#F5F1EA"'
                 f' font-family="monospace" font-size="{font_size}" font-weight="700">{html.escape(label.upper())}</text>'
             )
 
-    lines.append('<text x="44" y="1002" fill="#8CB9E8" font-family="monospace" font-size="11">USED = IMPLEMENTED IN SOURCE · EXPERIMENTAL DEPENDENCIES ARE OMITTED</text>')
+    lines.append('<text x="25" y="1002" fill="#8CB9E8" font-family="monospace" font-size="9">USED = IMPLEMENTED IN SOURCE · EXPERIMENTAL DEPENDENCIES OMITTED</text>')
     lines.append('</svg>')
     return "\n".join(lines) + "\n"
 
