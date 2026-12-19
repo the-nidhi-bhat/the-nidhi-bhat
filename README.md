@@ -7,132 +7,139 @@
   · <a href="https://github.com/the-nidhi-bhat?tab=repositories">Repositories ↗</a>
 </p>
 
-I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build software across web engineering, applied AI and human-centered interfaces, and I care about making complex decisions easier to understand. I use design and motion to turn technical work into a clearer experience.
+I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**, building software where applied AI meets human-centered technology.
+
+My work spans web engineering, policy-aware interfaces, evidence-led applications and creative development. As a GDG on Campus co-organizer, I also help run workshops and Wednesday Build Hour for a campus community that learns by making.
 
 ## Selected work
 
 <img src="assets/night-line/terminal.svg" width="100%" alt="Terminal animation listing selected projects"/>
 
+### Flagship / Earth Pulse
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 <img src="assets/night-line/art0.gif" width="100%" alt="Animated Earth Pulse rotating globe"/>
-<h3>Earth Pulse</h3>
-<p>A geospatial explorer for reviewing how Earth systems change over time. Built with Team DOOMS-SQUAD for the NASA Space Apps Challenge.</p>
+</td>
+<td width="42%" valign="top">
+<h3>Explore 40 years of a changing planet.</h3>
+<p><strong>Earth Pulse</strong> lets people inspect geospatial change through an interactive scientific map and trend-focused interface.</p>
 <p><sub>Python · Geospatial data · Interactive maps · Visual analytics</sub></p>
-<p><b><a href="https://earth-pulse-kkud.vercel.app/">Live demo ↗</a> · <a href="https://github.com/cyberhatc/earth-pulse">Source ↗</a> · <a href="#milestones">Recognition ↓</a></b></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/night-line/art1.gif" width="100%" alt="Animated Mindful Haven breathing interface"/>
-<h3>Mindful Haven</h3>
-<p>Guided breathing, private journaling and focus tools. Guest mode uses fictional data and browser storage.</p>
-<p><sub>Next.js · React · TypeScript · Tailwind CSS</sub></p>
-<p><b><a href="https://mind-haven-rouge.vercel.app/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven">Source ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots">Screenshots ↗</a></b></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/night-line/art2.gif" width="100%" alt="Animated NIVARAN AI project artwork"/>
-<h3>NIVARAN AI</h3>
-<p>A multilingual grievance workflow that lets citizens review repair evidence, challenge a closure and keep the case on a traceable record.</p>
-<p><sub>Next.js · FastAPI · Policy-governed AI</sub></p>
-<p><b><a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough ↗</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source ↗</a></b></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/night-line/art3.gif" width="100%" alt="Animated LegalX project artwork"/>
-<h3>LegalX</h3>
-<p>A contract-reasoning prototype that compares signed terms with executable parameters and leaves final judgment to people.</p>
-<p><sub>Python · Contract IR · Validation · Next.js</sub></p>
-<p><b><a href="https://lexora-legalx.vercel.app">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX/blob/main/docs/DEMO_GUIDE.md">Demo guide ↗</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source ↗</a></b></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/night-line/art4.gif" width="100%" alt="Animated FairHold milestone workflow"/>
-<h3>FairHold</h3>
-<p>A milestone-based workflow that moves a seller’s proof of work toward buyer approval while keeping demo payments simulated.</p>
-<p><sub>Next.js · TypeScript · PostgreSQL</sub></p>
-<p><b><a href="https://fairhold-beta.vercel.app/demo">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source ↗</a> · <a href="https://www.youtube.com/watch?v=DvCpRhXJ6VQ">Film ↗</a></b></p>
-</td>
-<td width="50%" valign="top">
-<img src="assets/night-line/art5.gif" width="100%" alt="Animated RSA cryptography artwork"/>
-<h3>RSA Cryptography</h3>
-<p>An interactive university exhibition project for exploring key generation, encryption and the mathematics behind public-key cryptography.</p>
-<p><sub>JavaScript · Cryptography · Number theory</sub></p>
-<p><b><a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source ↗</a></b></p>
+<p><b><a href="https://earth-pulse-kkud.vercel.app/">Live demo ↗</a> · <a href="https://github.com/cyberhatc/earth-pulse">Source ↗</a></b></p>
+<p><sub>NASA Space Apps · Team DOOMS-SQUAD · Local Galactic Winner</sub></p>
 </td>
 </tr>
 </table>
 
-## Behind the builds
+### Flagship / Mindful Haven
 
-<details>
-<summary><strong>NIVARAN AI · How does a dispute remain traceable?</strong></summary>
+<table>
+<tr>
+<td width="42%" valign="top">
+<h3>A calmer interface for everyday wellbeing.</h3>
+<p><strong>Mindful Haven</strong> combines guided breathing, private journaling and focus tools. I built the Next.js experience around fictional guest data and origin-specific browser storage.</p>
+<p><sub>Next.js · React · TypeScript · Tailwind CSS · Firebase · Gemini</sub></p>
+<p><b><a href="https://mind-haven-rouge.vercel.app/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven">Source ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots">Screenshots ↗</a></b></p>
+</td>
+<td width="58%" valign="top">
+<img src="assets/night-line/art1.gif" width="100%" alt="Animated Mindful Haven breathing interface"/>
+</td>
+</tr>
+</table>
 
-The problem is to keep a reported repair, an officer’s evidence, a citizen’s challenge and regional review in one coherent case history.
+### Supporting projects
 
-The implementation separates public grievance data from staff actions, preserves role-based access, and stores case transitions as auditable state changes. The trade-off is a more explicit backend workflow than an unstructured chat or status form, but that structure makes disputed cases inspectable.
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="assets/night-line/art2.gif" width="100%" alt="Animated NIVARAN AI project artwork"/>
+<h3>NIVARAN AI</h3>
+<p>Multilingual grievance review with evidence, dispute and role-based case history.</p>
+<p><sub>Next.js · FastAPI · SQLite · Policy-aware AI</sub></p>
+<p><b><a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough ↗</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source ↗</a></b></p>
+</td>
+<td width="33%" valign="top">
+<img src="assets/night-line/art3.gif" width="100%" alt="Animated LegalX project artwork"/>
+<h3>LegalX</h3>
+<p>Contract terms compared with executable parameters, leaving final judgment to people.</p>
+<p><sub>Python · Next.js · Contract IR · Validation</sub></p>
+<p><b><a href="https://lexora-legalx.vercel.app">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source ↗</a></b></p>
+</td>
+<td width="33%" valign="top">
+<img src="assets/night-line/art4.gif" width="100%" alt="Animated FairHold milestone workflow"/>
+<h3>FairHold</h3>
+<p>Milestone evidence and buyer approval with simulated payments.</p>
+<p><sub>Next.js · TypeScript · PostgreSQL</sub></p>
+<p><b><a href="https://fairhold-beta.vercel.app/demo">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source ↗</a></b></p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<img src="assets/night-line/art5.gif" width="100%" alt="Animated RSA cryptography artwork"/>
+<h3>RSA Cryptography</h3>
+<p>An interactive university exhibition for key generation and public-key mathematics.</p>
+<p><sub>JavaScript · Cryptography · Number theory</sub></p>
+<p><b><a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source ↗</a></b></p>
+</td>
+<td colspan="2" valign="middle">
+</td>
+</tr>
+</table>
 
-The implemented result is a four-role demo with citizen, officer, regional administrator and auditor views over synthetic grievance records.
+## Engineering case studies
 
-[Follow one grievance through all four roles](https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md)
-</details>
+### NIVARAN AI / repair evidence and dispute state
 
-<details>
-<summary><strong>FairHold · Who decides that a milestone is complete?</strong></summary>
+<img src="assets/night-line/nivaran-architecture.svg" width="100%" alt="Architecture diagram for the NIVARAN AI citizen, officer, regional and auditor workflows"/>
 
-The problem is coordinating proof of work and approval without letting either side infer that a payment or milestone is complete.
+**Problem:** A repair claim, evidence, challenge and final review need to remain connected without collapsing into an uncontrolled chat.
 
-The implementation models milestones explicitly: the seller submits evidence, the buyer reviews it and only then can the next step advance. The trade-off is more interaction than a simple marketplace listing, but the added state makes each transition visible.
+**Decision:** FastAPI separates role-aware case services, the Next.js interface presents one workflow to each role, and SQLite stores the synthetic case transitions used by the demo.
 
-The guided demo keeps payments simulated and follows the buyer and seller through the same milestone record.
+**Trade-off:** The explicit state model adds implementation weight, but makes dispute history inspectable instead of burying decisions inside free text.
 
-[Watch the three-minute product walkthrough](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
-</details>
+**Outcome:** Citizen, officer, regional administrator and auditor views operate over traceable grievance and evidence records.
 
-<details>
-<summary><strong>Mindful Haven · How can someone try the app privately?</strong></summary>
+[Four-role walkthrough ↗](https://github.com/the-nidhi-bhat/nivaran-ai/blob/main/docs/FOUR_ROLE_DEMO.md)
 
-The problem is to demonstrate wellbeing tools without requiring an account or exposing a visitor’s entries.
+### FairHold / milestone approval
 
-Guest mode uses fictional data, while journal entries and focus tools remain in browser storage. The trade-off is no cross-device sync, in exchange for a smaller privacy surface and a lower-friction first visit.
+**Problem:** A seller’s proof of work and a buyer’s approval should advance one visible milestone, not infer financial completion from separate interfaces.
 
-[Explore the demo guide](https://github.com/the-nidhi-bhat/Mind-Haven/blob/main/docs/DEMO_GUIDE.md)
-</details>
+**Decision:** The Next.js workflow models evidence submission, buyer review and milestone state explicitly. Payments remain simulated in the guided demo.
 
-## Engineering contributions outside this profile
+**Trade-off:** The implementation favors auditable state transitions over a faster, more ambiguous listing flow.
 
-- **Earth Pulse · responsive landing and visual system** — merged two [landing-page pull requests](https://github.com/cyberhatc/earth-pulse/pulls?q=is%3Apr+author%3Athe-nidhi-bhat) that improved responsive behavior and introduced graphite surfaces with scientific color cues. [Landing polish ↗](https://github.com/cyberhatc/earth-pulse/pull/1) · [Graphite visual system ↗](https://github.com/cyberhatc/earth-pulse/pull/2)
+**Outcome:** Buyers and sellers follow the same milestone record through submission and approval.
+
+[Three-minute walkthrough ↗](https://www.youtube.com/watch?v=DvCpRhXJ6VQ)
 
 ## Technical arsenal
 
-| Area | Used in completed work | Exploring |
-| :--- | :--- | :--- |
-| **Languages** | Python · C · C++ · JavaScript · TypeScript · SQL | — |
-| **Frontend & creative development** | HTML · CSS · React · Next.js · Tailwind CSS · Vite | — |
-| **Backend & APIs** | FastAPI · Node.js | — |
-| **Databases & cloud** | PostgreSQL · Firebase | Supabase · Google Cloud · AWS |
-| **AI & machine learning** | Gemini integration | — |
-| **Design & delivery** | Figma · Git · GitHub · VS Code · Vercel | — |
+<img src="assets/night-line/technical-arsenal.svg" width="100%" alt="Retro engineering console showing demonstrated technologies and active areas of exploration"/>
 
-## Milestones
+## Tokyo Departure Board
 
-- **NASA Space Apps · Local Galactic Winner** — Earth Pulse with Team DOOMS-SQUAD.
-- **National Mathematics Day · Third prize** — [RSA Cryptography](https://github.com/the-nidhi-bhat/cryptography-rsa) at the university model exhibition.
-- **GDG on Campus, VTU Belagavi · Co-organizer** — Wednesday Build Hour, campus ambassadors and hands-on workshops.
+<img src="assets/night-line/departure-board.svg" width="100%" alt="Verified recognition departure board for NASA Space Apps, RSA mathematics day and GDG on Campus"/>
+
+## Engineering contributions
+
+- **Earth Pulse — cyberhatc/earth-pulse**
+  Merged [responsive landing-page polish](https://github.com/cyberhatc/earth-pulse/pull/1) and a [graphite scientific visual system](https://github.com/cyberhatc/earth-pulse/pull/2), improving mobile presentation and shared earth-tone design cues.
 
 ## Inside my workspace
+
+I use the same principle in software and design: establish a clear system, then let motion reveal where the system matters.
 
 <img width="100%" src="assets/night-line/desk.gif" alt="Animated retro desk with an infinite corridor, falling matrix characters, signal graphs and overlapping windows"/>
 
 ## GitHub activity
 
-<a href="https://github.com/the-nidhi-bhat#js-contribution-activity"><img width="100%" src="assets/night-line/activity.svg" alt="Automatically updated GitHub contribution calendar with accurate contribution counts"/></a>
+<a href="https://github.com/the-nidhi-bhat#js-contribution-activity"><img width="100%" src="assets/night-line/activity.svg" alt="Automatically updated GitHub contribution calendar with accurate contribution counts and a moving crimson spider"/></a>
 
-<sub>Automatically updated daily from GitHub’s contribution data.</sub>
+<sub>Official GitHub contribution data · Automatically updated daily · No simulated activity</sub>
 
-[Current activity ↗](https://github.com/the-nidhi-bhat#js-contribution-activity) · [Pull requests ↗](https://github.com/pulls?q=is%3Apr+author%3Athe-nidhi-bhat+sort%3Aupdated-desc)
+## Last train
 
----
-
-<p align="center"><strong>Keep building.</strong>　<a href="https://nidhi-portfolio-rosy.vercel.app/">Visit my portfolio ↗</a></p>
+<a href="https://nidhi-portfolio-rosy.vercel.app/"><img width="100%" src="assets/night-line/last-train.svg" alt="Cinematic last train leaving Tokyo, with NIDHI.EXE — Still Building."/></a>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">NIDHI.EXE last train</title>
+  <desc id="desc">A crimson-lit Tokyo station at night. The train moves away toward a distant Tokyo Tower while the message still building remains.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#141922"/><stop offset=".65" stop-color="#25202A"/><stop offset="1" stop-color="#0B0E14"/></linearGradient>
+  </defs>
+  <rect width="960" height="320" fill="url(#sky)"/>
+  <circle cx="780" cy="72" r="36" fill="#E0231C" opacity=".16"/>
+  <path d="M0 220H960V320H0Z" fill="#090B10"/>
+  <path d="M0 236H960M0 258H960M0 280H960M0 302H960" stroke="#343A45" stroke-width="2"/>
+  <g stroke="#FF6268" opacity=".8">
+    <path d="M70 220V158H160V220M172 220V138H260V220M280 220V174H356V220M610 220V148H690V220M710 220V124H812V220"/>
+  </g>
+  <g fill="#F5F1EA" opacity=".75">
+    <rect x="86" y="174" width="14" height="7"/><rect x="112" y="174" width="14" height="7"/><rect x="192" y="154" width="16" height="8"/><rect x="224" y="154" width="16" height="8"/><rect x="630" y="164" width="16" height="8"/><rect x="660" y="164" width="16" height="8"/><rect x="732" y="142" width="18" height="8"/><rect x="768" y="142" width="18" height="8"/>
+  </g>
+  <path d="M835 220V72H843V220M839 72L800 156H878Z" fill="#8CB9E8" opacity=".65"/>
+  <g transform="translate(0 0)">
+    <animateTransform attributeName="transform" type="translate" values="-80 0;700 0" dur="18s" repeatCount="indefinite"/>
+    <rect x="-230" y="184" width="310" height="52" rx="8" fill="#E0231C"/>
+    <rect x="-220" y="194" width="290" height="32" rx="5" fill="#141922" stroke="#FF6268"/>
+    <circle cx="-196" cy="236" r="10" fill="#090B10"/><circle cx="-20" cy="236" r="10" fill="#090B10"/>
+    <rect x="-204" y="199" width="54" height="18" fill="#F5F1EA" opacity=".78"/>
+  </g>
+  <text x="44" y="62" fill="#F5F1EA" font-family="monospace" font-size="29" font-weight="700">NIDHI.EXE — STILL BUILDING.</text>
+  <text x="44" y="90" fill="#8CB9E8" font-family="monospace" font-size="16">NEXT STOP: SOMETHING WORTH CREATING.</text>
+  <text x="44" y="118" fill="#86D9BC" font-family="monospace" font-size="13">VISIT THE PORTFOLIO ↗</text>
+</svg>

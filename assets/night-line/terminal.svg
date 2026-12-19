@@ -3,29 +3,22 @@
   <desc id="desc">An automatically looping terminal animation showing sample commands and selected projects.</desc>
   <rect width="940" height="156" rx="12" fill="#0b1019"/>
   <g font-family="monospace" font-size="16">
-    <text x="24" y="34" fill="#ff8186">nidhi@belagavi ~ $</text>
-    <text x="240" y="34" fill="#f8f6f1">whoami
+    <text x="24" y="34" fill="#ff8186">nidhi@belagavi ~ $ whoami
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.22;1" dur="18s" repeatCount="indefinite"/>
     </text>
     <text x="24" y="76" fill="#bdd1e9" opacity="1">Nidhi — Software · Applied AI · Design
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.18;.22;1" dur="18s" repeatCount="indefinite"/>
     </text>
-    <text x="24" y="34" fill="#ff8186" opacity="0">nidhi@belagavi ~ $
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.31;.48;.52" dur="18s" repeatCount="indefinite"/>
-    </text>
-    <text x="240" y="34" fill="#f8f6f1" opacity="0">ls selected-work
+    <text x="24" y="34" fill="#ff8186" opacity="0">nidhi@belagavi ~ $ ls selected-work
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.31;.48;.52" dur="18s" repeatCount="indefinite"/>
     </text>
     <text x="24" y="76" fill="#bdd1e9" opacity="0">Earth Pulse / Mindful Haven / NIVARAN AI / LegalX / FairHold / RSA
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.31;.48;.52" dur="18s" repeatCount="indefinite"/>
     </text>
-    <text x="24" y="34" fill="#ff8186" opacity="0">nidhi@belagavi ~ $
+    <text x="24" y="34" fill="#ff8186" opacity="0">nidhi@belagavi ~ $ git status
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.61;.78;.82" dur="18s" repeatCount="indefinite"/>
     </text>
-    <text x="240" y="34" fill="#f8f6f1" opacity="0">git status
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.61;.78;.82" dur="18s" repeatCount="indefinite"/>
-    </text>
-    <text x="24" y="76" fill="#bdd1e9" opacity="0">Building something meaningful...
+    <text x="24" y="76" fill="#bdd1e9" opacity="0">Still building.
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.61;.78;.82" dur="18s" repeatCount="indefinite"/>
     </text>
   </g>
