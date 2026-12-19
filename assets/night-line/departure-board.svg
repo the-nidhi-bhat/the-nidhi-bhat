@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="img" aria-labelledby="title desc">
+  <title id="title">Tokyo departure board</title>
+  <desc id="desc">A railway-style board displaying Nidhi's verified NASA, National Mathematics Day and GDG milestones.</desc>
+  <defs>
+    <pattern id="scan" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#0B0E14"/><path d="M0 5.5H6" stroke="#2A313D" stroke-width=".5"/></pattern>
+  </defs>
+  <rect width="960" height="260" rx="16" fill="#0B0E14"/>
+  <rect x="14" y="14" width="932" height="232" rx="10" fill="url(#scan)" stroke="#E0231C" stroke-opacity=".55"/>
+  <rect x="14" y="14" width="932" height="44" rx="10" fill="#141922"/>
+  <text x="38" y="43" fill="#FF6268" font-family="monospace" font-size="16" font-weight="700">BELAGAVI / TOKYO NIGHT LINE</text>
+  <text x="922" y="43" text-anchor="end" fill="#86D9BC" font-family="monospace" font-size="13">NEXT STOP: BUILD</text>
+  <g font-family="monospace">
+    <text x="38" y="94" fill="#8CB9E8" font-size="12">TIME</text><text x="150" y="94" fill="#8CB9E8" font-size="12">DESTINATION / RECOGNITION</text><text x="735" y="94" fill="#8CB9E8" font-size="12">STATUS</text>
+    <path d="M38 106H922" stroke="#8CB9E8" stroke-opacity=".24"/>
+    <text x="38" y="136" fill="#F5F1EA" font-size="15">2026</text><text x="150" y="136" fill="#F5F1EA" font-size="16">NASA SPACE APPS / LOCAL GALACTIC WINNER</text><text x="735" y="136" fill="#86D9BC" font-size="15">BOARDING</text>
+    <text x="38" y="168" fill="#F5F1EA" font-size="15">AWARD</text><text x="150" y="168" fill="#F5F1EA" font-size="16">NATIONAL MATH DAY / RSA / THIRD PRIZE</text><text x="735" y="168" fill="#86D9BC" font-size="15">ARRIVED</text>
+    <text x="38" y="200" fill="#F5F1EA" font-size="15">COMMUNITY</text><text x="150" y="200" fill="#F5F1EA" font-size="16">GDG ON CAMPUS VTU / CO-ORGANIZER</text><text x="735" y="200" fill="#86D9BC" font-size="15">ON TRACK</text>
+  </g>
+  <rect x="735" y="218" width="187" height="4" rx="2" fill="#E0231C">
+    <animate attributeName="width" values="80;187;80" dur="8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
