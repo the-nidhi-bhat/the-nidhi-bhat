@@ -9,7 +9,7 @@
 
 I’m **Nidhi**, a Computer Science and Business Systems student at **VTU Belagavi**. I build full-stack apps and work on the parts people have to trust. Where did this forecast come from? Who can close a civic complaint? What stays on your device?
 
-I use AI to help people explore those questions and motion to show what changes on screen. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
+I work on AI tools for reviewing evidence and use animation to make changes in data easier to follow. On campus, I co-organize **GDG at VTU Belagavi** and help run Wednesday Build Hour.
 
 [01 Work](#selected-work) · [02 Engineering](#behind-the-builds) · [03 Tools](#technologies-i-use) · [04 Departures](#tokyo-departure-board) · [05 Workspace](#inside-my-workspace) · [06 Activity](#github-activity)
 
@@ -23,11 +23,13 @@ I use AI to help people explore those questions and motion to show what changes 
 
 **Can two neighboring places be getting wetter and drier at the same time?** Earth Pulse compares local trends across four decades of rainfall, temperature and vegetation. Its offline demo labels simulated data.
 
-[![Earth Pulse landing page with a satellite view and a place-based investigation guide](assets/night-line/product0.jpg)](https://earth-pulse-kkud.vercel.app/)
+[![Earth Pulse home and the case-study map with trend charts](assets/night-line/product0.gif)](https://earth-pulse-kkud.vercel.app/)
 
-I contributed the [responsive landing page](https://github.com/cyberhatc/earth-pulse/pull/1) and [graphite map styling](https://github.com/cyberhatc/earth-pulse/pull/2) to the team project.
+I contributed the [responsive landing page](https://github.com/cyberhatc/earth-pulse/pull/1) and [graphite visual system](https://github.com/cyberhatc/earth-pulse/pull/2) to the team project.
 
-[Explore Earth Pulse](https://earth-pulse-kkud.vercel.app/) · [Source](https://github.com/cyberhatc/earth-pulse)　**Python · React · Leaflet**
+[Explore Earth Pulse](https://earth-pulse-kkud.vercel.app/) · [Source](https://github.com/cyberhatc/earth-pulse)
+
+Python · React · Leaflet
 
 ### 02　Mindful Haven
 
@@ -35,33 +37,43 @@ I contributed the [responsive landing page](https://github.com/cyberhatc/earth-p
 
 **Take a breath before writing a word.** Start with a breathing exercise, record a mood or open a private journal. Guest mode uses fictional entries so you can try the dashboard without sharing a personal story.
 
-[![Mindful Haven welcome screen with the Learn More route to the dashboard](assets/night-line/product1.jpg)](https://mind-haven-rouge.vercel.app/)
+[![Mindful Haven home and the mood, journaling and yoga tools](assets/night-line/product1.gif)](https://mind-haven-rouge.vercel.app/)
 
-[Try Mindful Haven](https://mind-haven-rouge.vercel.app/) · [Source](https://github.com/the-nidhi-bhat/Mind-Haven) · [Screenshots](https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots)　**Next.js · Firebase · Gemini**
+[Try Mindful Haven](https://mind-haven-rouge.vercel.app/) · [Source](https://github.com/the-nidhi-bhat/Mind-Haven) · [Screenshots](https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots)
 
-### 03　NIVARAN AI · Civic technology
+Next.js · Firebase · Gemini
+
+### 03　NIVARAN AI
 
 <img src="assets/night-line/art2.gif" width="480" alt="NIVARAN AI animated overview of civic technology"/>
 
-Citizens can challenge a repair and follow the evidence through a multilingual review. <a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a>
+Citizens can challenge a repair and follow the evidence through a multilingual review.
 
-### 04　LegalX · Agreement review
+<a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source</a>
+
+### 04　LegalX
 
 <img src="assets/night-line/art3.gif" width="480" alt="LegalX animated overview of agreement review"/>
 
-The Python engine checks contract terms against executable parameters. Approvals belong to a specific version. <a href="https://lexora-legalx.vercel.app">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source</a>
+The Python engine checks contract terms against executable parameters. Approvals belong to a specific version.
 
-### 05　FairHold · Milestone payments
+<a href="https://lexora-legalx.vercel.app">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source</a>
+
+### 05　FairHold
 
 <img src="assets/night-line/art4.gif" width="480" alt="FairHold animated overview of milestone payments"/>
 
-A seller submits proof and a buyer reviews it. The guided demo simulates payments. <a href="https://fairhold-beta.vercel.app/demo">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a>
+A seller submits proof and a buyer reviews it. The guided demo simulates payments.
 
-### 06　RSA Cryptography · Interactive mathematics
+<a href="https://fairhold-beta.vercel.app/demo">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source</a>
+
+### 06　RSA Cryptography
 
 <img src="assets/night-line/art5.gif" width="480" alt="RSA Cryptography animated overview of interactive mathematics"/>
 
-A university exhibition that lets visitors follow key generation, encryption and decryption. <a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source</a>
+A university exhibition that lets visitors follow key generation, encryption and decryption.
+
+<a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source</a>
 
 ## Behind the builds
 
@@ -96,7 +108,9 @@ Watch the corridor behind the infinity loop. The three windows share a rhythm, f
 
 <a href="https://github.com/the-nidhi-bhat"><img width="100%" src="assets/night-line/activity.svg" alt="Automatically updated GitHub contribution calendar with accurate contribution counts and a moving crimson spider"/></a>
 
-<sub>GitHub GraphQL · Daily refresh at 06:17 UTC</sub>
+<sub>GitHub GraphQL · Scheduled daily at 06:17 UTC</sub>
+
+[View the full calendar](assets/night-line/activity.svg) · [How it updates](docs/activity-calendar.md)
 
 ## Last train
 
