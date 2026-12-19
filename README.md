@@ -17,72 +17,56 @@ My work spans web engineering, policy-aware interfaces, evidence-led application
 
 ### Flagship / Earth Pulse
 
-<table>
-<tr>
-<td width="58%" valign="top">
 <img src="assets/night-line/art0.gif" width="100%" alt="Animated Earth Pulse rotating globe"/>
-</td>
-<td width="42%" valign="top">
+
 <h3>Explore 40 years of a changing planet.</h3>
 <p><strong>Earth Pulse</strong> lets people inspect geospatial change through an interactive scientific map and trend-focused interface.</p>
 <p><sub>Python · Geospatial data · Interactive maps · Visual analytics</sub></p>
 <p><b><a href="https://earth-pulse-kkud.vercel.app/">Live demo ↗</a> · <a href="https://github.com/cyberhatc/earth-pulse">Source ↗</a></b></p>
 <p><sub>NASA Space Apps · Team DOOMS-SQUAD · Local Galactic Winner</sub></p>
-</td>
-</tr>
-</table>
 
 ### Flagship / Mindful Haven
 
-<table>
-<tr>
-<td width="42%" valign="top">
 <h3>A calmer interface for everyday wellbeing.</h3>
 <p><strong>Mindful Haven</strong> combines guided breathing, private journaling and focus tools. I built the Next.js experience around fictional guest data and origin-specific browser storage.</p>
 <p><sub>Next.js · React · TypeScript · Tailwind CSS · Firebase · Gemini</sub></p>
 <p><b><a href="https://mind-haven-rouge.vercel.app/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven">Source ↗</a> · <a href="https://github.com/the-nidhi-bhat/Mind-Haven#application-screenshots">Screenshots ↗</a></b></p>
-</td>
-<td width="58%" valign="top">
+
 <img src="assets/night-line/art1.gif" width="100%" alt="Animated Mindful Haven breathing interface"/>
-</td>
-</tr>
-</table>
 
 ### Supporting projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <img src="assets/night-line/art2.gif" width="100%" alt="Animated NIVARAN AI project artwork"/>
 <h3>NIVARAN AI</h3>
 <p>Multilingual grievance review with evidence, dispute and role-based case history.</p>
 <p><sub>Next.js · FastAPI · SQLite · Policy-aware AI</sub></p>
 <p><b><a href="https://github.com/the-nidhi-bhat/nivaran-ai#a-four-minute-demonstration">Walkthrough ↗</a> · <a href="https://github.com/the-nidhi-bhat/nivaran-ai">Source ↗</a></b></p>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <img src="assets/night-line/art3.gif" width="100%" alt="Animated LegalX project artwork"/>
 <h3>LegalX</h3>
 <p>Contract terms compared with executable parameters, leaving final judgment to people.</p>
 <p><sub>Python · Next.js · Contract IR · Validation</sub></p>
 <p><b><a href="https://lexora-legalx.vercel.app">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/LEXORA-LegalX">Source ↗</a></b></p>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <img src="assets/night-line/art4.gif" width="100%" alt="Animated FairHold milestone workflow"/>
 <h3>FairHold</h3>
 <p>Milestone evidence and buyer approval with simulated payments.</p>
 <p><sub>Next.js · TypeScript · PostgreSQL</sub></p>
 <p><b><a href="https://fairhold-beta.vercel.app/demo">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/fairhold">Source ↗</a></b></p>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <img src="assets/night-line/art5.gif" width="100%" alt="Animated RSA cryptography artwork"/>
 <h3>RSA Cryptography</h3>
 <p>An interactive university exhibition for key generation and public-key mathematics.</p>
 <p><sub>JavaScript · Cryptography · Number theory</sub></p>
 <p><b><a href="https://the-nidhi-bhat.github.io/cryptography-rsa/">Live demo ↗</a> · <a href="https://github.com/the-nidhi-bhat/cryptography-rsa">Source ↗</a></b></p>
-</td>
-<td colspan="2" valign="middle">
 </td>
 </tr>
 </table>
