@@ -66,10 +66,10 @@ I work on AI tools for reviewing evidence and use animation to make changes in d
 
 ## Technologies I Use
 
-<picture>
+<p align="center"><picture>
   <source media="(max-width: 900px)" srcset="assets/night-line/technologies-mobile.svg"/>
-  <img src="assets/night-line/technologies.svg" width="100%" alt="Six groups of tools from Python and TypeScript to GSAP, Three.js, FastAPI, PostgreSQL, scikit-learn, Playwright and Actions. Full text and source evidence below."/>
-</picture>
+  <img src="assets/night-line/technologies.svg" width="680" alt="Six groups of tools from Python and TypeScript to GSAP, Three.js, FastAPI, PostgreSQL, scikit-learn, Playwright and Actions. Full text and source evidence below."/>
+</picture></p>
 
 [Full inventory and source evidence](docs/technology-inventory.json) · Exploring Drei and Figma
 
